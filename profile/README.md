@@ -19,7 +19,7 @@
 </p>
 
 ```bash
-npx -y pagehaul scrape [https://example.com](https://example.com)
+npx -y pagehaul scrape https://example.com
 ```
 
 ### What lives here
