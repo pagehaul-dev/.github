@@ -1,0 +1,679 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" preserveAspectRatio="xMidYMid meet">
+  <defs>
+    <!-- Archival cotton paper & tree gradients -->
+    <linearGradient id="paperSheet" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="56%" stop-color="#FAF9F4"/>
+      <stop offset="100%" stop-color="#ECEAF2"/>
+    </linearGradient>
+    <linearGradient id="dogEarGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4E5F7"/>
+      <stop offset="52%" stop-color="#C9CCEE"/>
+      <stop offset="100%" stop-color="#AEB1E8"/>
+    </linearGradient>
+    <linearGradient id="cliBarGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A0A26"/>
+      <stop offset="28%" stop-color="#151544"/>
+      <stop offset="54%" stop-color="#232366"/>
+      <stop offset="82%" stop-color="#141442"/>
+      <stop offset="100%" stop-color="#090922"/>
+    </linearGradient>
+    <linearGradient id="trunkContactAO" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#07071E" stop-opacity="0.92"/>
+      <stop offset="52%" stop-color="#0B0B2A" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#0B0B2A" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="trunkRimRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#8A8CFF" stop-opacity="0.0"/>
+      <stop offset="35%" stop-color="#B0B2FF" stop-opacity="0.62"/>
+      <stop offset="92%" stop-color="#D2D4FF" stop-opacity="0.50"/>
+      <stop offset="100%" stop-color="#D2D4FF" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="trunkBaseBevel" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#080822" stop-opacity="0.0"/>
+      <stop offset="30%" stop-color="#9A9CFF" stop-opacity="0.44"/>
+      <stop offset="68%" stop-color="#C0C2FF" stop-opacity="0.60"/>
+      <stop offset="100%" stop-color="#080822" stop-opacity="0.0"/>
+    </linearGradient>
+    <radialGradient id="floorShadowWide" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#0B0B32" stop-opacity="0.56"/>
+      <stop offset="40%" stop-color="#0B0B32" stop-opacity="0.30"/>
+      <stop offset="72%" stop-color="#0B0B32" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#0B0B32" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="starAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.42"/>
+      <stop offset="28%" stop-color="#DCDFFF" stop-opacity="0.20"/>
+      <stop offset="62%" stop-color="#B8BCFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </radialGradient>
+
+    <!-- Generously padded sRGB Gaussian blur filters (zero edge clipping) -->
+    <filter id="sheetBlurHeavy" x="-25%" y="-50%" width="150%" height="200%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="18"/>
+    </filter>
+    <filter id="sheetBlurMed" x="-25%" y="-40%" width="150%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="13"/>
+    </filter>
+    <filter id="sheetBlurCrisp" x="-30%" y="-40%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="9"/>
+    </filter>
+    <filter id="castOnPaperAO" x="-30%" y="-40%" width="160%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="6"/>
+    </filter>
+    <filter id="dogEarAO" x="-75%" y="-75%" width="250%" height="250%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4.5"/>
+    </filter>
+
+    <!-- Headline slips (warm archival ivory + satin champagne-gold FIRST) -->
+    <linearGradient id="deckPaperHero" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#FAF8F2"/>
+      <stop offset="58%" stop-color="#F1EEE6"/>
+      <stop offset="100%" stop-color="#E4E0D8"/>
+    </linearGradient>
+    <linearGradient id="deckCobalt" x1="12%" y1="0%" x2="88%" y2="100%">
+      <stop offset="0%" stop-color="#FCE4A8"/>
+      <stop offset="48%" stop-color="#E6B862"/>
+      <stop offset="100%" stop-color="#BE8B38"/>
+    </linearGradient>
+    <linearGradient id="deckInk" x1="50%" y1="0%" x2="50%" y2="100%">
+      <stop offset="0%" stop-color="#120F58"/>
+      <stop offset="52%" stop-color="#211FA8"/>
+      <stop offset="100%" stop-color="#2E2EC8"/>
+    </linearGradient>
+    <linearGradient id="deckFoldLight" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#E4E5F7"/>
+      <stop offset="100%" stop-color="#AEB1E8"/>
+    </linearGradient>
+    <linearGradient id="deckFoldCobalt" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#FFF7DE"/>
+      <stop offset="100%" stop-color="#E6C276"/>
+    </linearGradient>
+    <filter id="deckDropDeep" x="-25%" y="-50%" width="150%" height="220%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="12"/>
+    </filter>
+    <filter id="deckDropMid" x="-35%" y="-65%" width="170%" height="240%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="7"/>
+    </filter>
+
+    <!-- All clipPaths hoisted to root defs (zero nested defs) -->
+    <clipPath id="clipDeckHero">
+      <path d="M0,0 L570,0 L592,22 L592,122 L0,122 Z"/>
+    </clipPath>
+    <clipPath id="clipDeckFirst">
+      <path d="M0,0 L144,0 L158,14 L158,48 L0,48 Z"/>
+    </clipPath>
+    <clipPath id="clipTrunk">
+      <path d="M556,1184 L644,1184 L655.4,1264.0 Q656.0,1268.0 652.0,1268.0 L548.0,1268.0 Q544.0,1268.0 544.6,1264.0 Z"/>
+    </clipPath>
+    <clipPath id="clip_tier5">
+      <path d="M352.0,964.0 L848.0,964.0 L945.2,1130.0 L919.2,1186.0 L222.0,1186.0 Z"/>
+    </clipPath>
+    <clipPath id="clip_tier4">
+      <path d="M414.0,790.0 L786.0,790.0 L912.0,1004.0 L342.6,1004.0 L318.6,952.0 Z"/>
+    </clipPath>
+    <clipPath id="clip_tier3">
+      <path d="M476.0,622.0 L724.0,622.0 L819.2,778.0 L799.8,822.0 L354.0,822.0 Z"/>
+    </clipPath>
+    <clipPath id="clip_tier2">
+      <path d="M535.0,466.0 L665.0,466.0 L777.0,654.0 L460.8,654.0 L444.4,618.0 Z"/>
+    </clipPath>
+    <clipPath id="clip_tier1">
+      <path d="M597.0,334.0 Q600.0,329.8 603.0,334.0 L689.4,466.0 L677.5,496.0 L491.0,496.0 Z"/>
+    </clipPath>
+
+    <!-- Exact verbatim Royal Sweep social preview background -->
+    <linearGradient id="b30a" x1="0" y1="0" x2="0.2" y2="1">
+      <stop offset="0%" stop-color="#5556E8"/>
+      <stop offset="44%" stop-color="#4C4CE0"/>
+      <stop offset="100%" stop-color="#28269C"/>
+    </linearGradient>
+    <radialGradient id="k30a" cx="18%" cy="14%" r="54%">
+      <stop offset="0%" stop-color="#696AF6" stop-opacity="0.28"/>
+      <stop offset="50%" stop-color="#5556EB" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#4C4CE0" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="f30a" cx="56%" cy="112%" r="72%">
+      <stop offset="0%" stop-color="#211F88" stop-opacity="0.58"/>
+      <stop offset="100%" stop-color="#28269C" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="champagneAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="48%" stop-color="#9B9EFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#171568" stop-opacity="0.0"/>
+    </radialGradient>
+
+    <!-- Hero Sapphire Glass Bauble -->
+    <clipPath id="clipOrbHero"><circle cx="776" cy="148" r="56"/></clipPath>
+    <radialGradient id="orbHeroBody" cx="32%" cy="26%" r="74%" fx="28%" fy="22%">
+      <stop offset="0%" stop-color="#6096FF"/>
+      <stop offset="28%" stop-color="#2650EC"/>
+      <stop offset="60%" stop-color="#11239E"/>
+      <stop offset="86%" stop-color="#09105E"/>
+      <stop offset="100%" stop-color="#050838"/>
+    </radialGradient>
+    <radialGradient id="orbHeroRim" cx="72%" cy="78%" r="58%">
+      <stop offset="0%" stop-color="#9AC4FF" stop-opacity="0.48"/>
+      <stop offset="48%" stop-color="#3B6BFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#050838" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="orbHeroBottomBounce" cx="46%" cy="95%" r="38%">
+      <stop offset="0%" stop-color="#CBE2FF" stop-opacity="0.36"/>
+      <stop offset="100%" stop-color="#11239E" stop-opacity="0.0"/>
+    </radialGradient>
+    <linearGradient id="orbHeroStroke" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#D8E8FF" stop-opacity="0.52"/>
+      <stop offset="45%" stop-color="#7EA6FF" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#B8D2FF" stop-opacity="0.38"/>
+    </linearGradient>
+
+    <!-- Shared glass specular sweep & neck contact shadow -->
+    <linearGradient id="orbSpecSweep" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.54"/>
+      <stop offset="45%" stop-color="#FFFFFF" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.0"/>
+    </linearGradient>
+    <linearGradient id="capNeckShadow" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#06051E" stop-opacity="0.56"/>
+      <stop offset="100%" stop-color="#06051E" stop-opacity="0.0"/>
+    </linearGradient>
+
+    <!-- Secondary Ruby Glass Bauble -->
+    <clipPath id="clipOrbRuby"><circle cx="672" cy="84" r="28"/></clipPath>
+    <radialGradient id="orbRubyBody" cx="34%" cy="28%" r="72%" fx="28%" fy="24%">
+      <stop offset="0%" stop-color="#F05E7C"/>
+      <stop offset="32%" stop-color="#BE2044"/>
+      <stop offset="68%" stop-color="#6A0E22"/>
+      <stop offset="100%" stop-color="#320410"/>
+    </radialGradient>
+    <radialGradient id="orbRubyRim" cx="70%" cy="78%" r="56%">
+      <stop offset="0%" stop-color="#FFA6B8" stop-opacity="0.42"/>
+      <stop offset="55%" stop-color="#BE2044" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#320410" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="orbRubyBottomBounce" cx="46%" cy="95%" r="38%">
+      <stop offset="0%" stop-color="#FFC2CE" stop-opacity="0.30"/>
+      <stop offset="100%" stop-color="#6A0E22" stop-opacity="0.0"/>
+    </radialGradient>
+    <linearGradient id="orbRubyStroke" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFD6DE" stop-opacity="0.48"/>
+      <stop offset="45%" stop-color="#E87490" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#FFB8C6" stop-opacity="0.34"/>
+    </linearGradient>
+
+    <!-- Far-Right Jewel-Glass Amber/Gold Bauble (nudged +10px right to cx=1192) -->
+    <clipPath id="clipOrbGold"><circle cx="1192" cy="112" r="27"/></clipPath>
+    <radialGradient id="orbGoldBody" cx="32%" cy="26%" r="74%" fx="26%" fy="22%">
+      <stop offset="0%" stop-color="#FFE8A6"/>
+      <stop offset="30%" stop-color="#E5B148"/>
+      <stop offset="66%" stop-color="#A86E18"/>
+      <stop offset="100%" stop-color="#502E08"/>
+    </radialGradient>
+    <radialGradient id="orbGoldRim" cx="70%" cy="78%" r="58%">
+      <stop offset="0%" stop-color="#FFE8A8" stop-opacity="0.46"/>
+      <stop offset="55%" stop-color="#D89D32" stop-opacity="0.12"/>
+      <stop offset="100%" stop-color="#502E08" stop-opacity="0.0"/>
+    </radialGradient>
+    <radialGradient id="orbGoldBottomBounce" cx="46%" cy="95%" r="38%">
+      <stop offset="0%" stop-color="#FFF0C4" stop-opacity="0.34"/>
+      <stop offset="100%" stop-color="#A86E18" stop-opacity="0.0"/>
+    </radialGradient>
+    <linearGradient id="orbGoldStroke" x1="15%" y1="10%" x2="85%" y2="90%">
+      <stop offset="0%" stop-color="#FFF3D2" stop-opacity="0.54"/>
+      <stop offset="45%" stop-color="#F0C060" stop-opacity="0.20"/>
+      <stop offset="100%" stop-color="#FFE6A8" stop-opacity="0.38"/>
+    </linearGradient>
+    <radialGradient id="rightGoldAura" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#FCE09A" stop-opacity="0.14"/>
+      <stop offset="52%" stop-color="#D49F4E" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#4C4CE0" stop-opacity="0.0"/>
+    </radialGradient>
+
+    <!-- Brushed gold crown cap gradient (specular shifted left to match 32% key light) -->
+    <linearGradient id="capGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#744E20"/>
+      <stop offset="22%" stop-color="#DFB264"/>
+      <stop offset="36%" stop-color="#FFF5DE"/>
+      <stop offset="58%" stop-color="#D9A858"/>
+      <stop offset="82%" stop-color="#9A6C2E"/>
+      <stop offset="100%" stop-color="#583814"/>
+    </linearGradient>
+
+    <!-- sRGB ornament drop shadows -->
+    <filter id="orbDrop" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="10"/>
+      <feOffset dx="0" dy="12"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.36"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="orbDropSm" x="-40%" y="-40%" width="180%" height="180%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6"/>
+      <feOffset dx="0" dy="7"/>
+      <feComponentTransfer><feFuncA type="linear" slope="0.30"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+
+    <!-- Richer gold script & bright light pagehaul wordmark gradients -->
+    <linearGradient id="celebratingGrad" x1="0%" y1="0%" x2="100%" y2="15%">
+      <stop offset="0%" stop-color="#FFF6DC"/>
+      <stop offset="50%" stop-color="#FFE296"/>
+      <stop offset="100%" stop-color="#F4CA64"/>
+    </linearGradient>
+    <linearGradient id="pagehaulLightGrad" x1="0%" y1="0%" x2="100%" y2="25%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#F2F4FF"/>
+      <stop offset="100%" stop-color="#E4E7FF"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Full-bleed verbatim Royal Sweep background (1280x360) -->
+  <rect x="0" y="0" width="1280" height="360" fill="url(#b30a)"/>
+  <rect x="0" y="0" width="1280" height="360" fill="url(#k30a)"/>
+  <rect x="0" y="0" width="1280" height="360" fill="url(#f30a)"/>
+
+  <!-- Symmetric subtle architectural drafting grid (100px left & right margins) -->
+  <g id="bannerDraftGrid" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1">
+    <line x1="100" y1="0" x2="100" y2="360"/>
+    <line x1="220" y1="0" x2="220" y2="360"/>
+    <line x1="340" y1="0" x2="340" y2="360"/>
+    <line x1="460" y1="0" x2="460" y2="360"/>
+    <line x1="580" y1="0" x2="580" y2="360"/>
+    <line x1="700" y1="0" x2="700" y2="360"/>
+    <line x1="820" y1="0" x2="820" y2="360"/>
+    <line x1="940" y1="0" x2="940" y2="360"/>
+    <line x1="1060" y1="0" x2="1060" y2="360"/>
+    <line x1="1180" y1="0" x2="1180" y2="360"/>
+    <line x1="0" y1="60" x2="1280" y2="60"/>
+    <line x1="0" y1="180" x2="1280" y2="180"/>
+    <line x1="0" y1="300" x2="1280" y2="300"/>
+  </g>
+
+  <!-- Crisp snowfall specks -->
+  <g id="bannerSnow" fill="#FFFFFF">
+    <circle cx="52" cy="48" r="1.4" fill-opacity="0.34"/>
+    <circle cx="148" cy="28" r="1.0" fill-opacity="0.24"/>
+    <circle cx="426" cy="44" r="1.2" fill-opacity="0.28"/>
+    <circle cx="654" cy="34" r="1.4" fill-opacity="0.30"/>
+    <circle cx="728" cy="118" r="1.1" fill-opacity="0.24"/>
+    <circle cx="762" cy="242" r="1.2" fill-opacity="0.22"/>
+    <circle cx="688" cy="306" r="1.0" fill-opacity="0.20"/>
+    <circle cx="48" cy="296" r="1.1" fill-opacity="0.20"/>
+    <circle cx="596" cy="322" r="1.2" fill-opacity="0.18"/>
+    <circle cx="842" cy="64" r="1.3" fill-opacity="0.30"/>
+    <circle cx="1142" cy="52" r="1.5" fill-opacity="0.32"/>
+    <circle cx="1224" cy="148" r="1.1" fill-opacity="0.26"/>
+    <circle cx="1188" cy="264" r="1.3" fill-opacity="0.24"/>
+    <circle cx="1238" cy="318" r="1.0" fill-opacity="0.20"/>
+    <circle cx="826" cy="292" r="1.1" fill-opacity="0.20"/>
+    <circle cx="1084" cy="316" r="1.2" fill-opacity="0.18"/>
+  </g>
+
+  <!-- Crisp 4-point sparkle stars & vector snowflakes (collisions resolved) -->
+  <g id="bannerSparkles">
+    <path d="M58.0,152.0 Q59.6,158.4 66.0,160.0 Q59.6,161.6 58.0,168.0 Q56.4,161.6 50.0,160.0 Q56.4,158.4 58.0,152.0 Z" fill="#FFFFFF" fill-opacity="0.62"/>
+    <path d="M612.0,112.0 Q613.2,116.8 618.0,118.0 Q613.2,119.2 612.0,124.0 Q610.8,119.2 606.0,118.0 Q610.8,116.8 612.0,112.0 Z" fill="#E2E5FF" fill-opacity="0.72"/>
+    <path d="M846.0,52.0 Q847.4,57.6 853.0,59.0 Q847.4,60.4 846.0,66.0 Q844.6,60.4 839.0,59.0 Q844.6,57.6 846.0,52.0 Z" fill="#FFFFFF" fill-opacity="0.58"/>
+    <path d="M1228.0,230.5 Q1229.5,236.5 1235.5,238.0 Q1229.5,239.5 1228.0,245.5 Q1226.5,239.5 1220.5,238.0 Q1226.5,236.5 1228.0,230.5 Z" fill="#D8DCFF" fill-opacity="0.66"/>
+    <g transform="translate(868, 250) scale(0.62)" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <line x1="0" y1="-16" x2="0" y2="16"/>
+      <line x1="-13.86" y1="-8" x2="13.86" y2="8"/>
+      <line x1="-13.86" y1="8" x2="13.86" y2="-8"/>
+      <path d="M-3.5,-10 L0,-6.5 L3.5,-10 M-3.5,10 L0,6.5 L3.5,10"/>
+    </g>
+    <g transform="translate(518, 62) scale(0.54)" stroke="#E6E8FF" stroke-opacity="0.52" stroke-width="1.6" stroke-linecap="round" fill="none">
+      <line x1="0" y1="-16" x2="0" y2="16"/>
+      <line x1="-13.86" y1="-8" x2="13.86" y2="8"/>
+      <line x1="-13.86" y1="8" x2="13.86" y2="-8"/>
+    </g>
+  </g>
+
+  <!-- Warm champagne-gold star echo right of tree -->
+  <g transform="translate(1160, 218) scale(0.62) translate(-1012, -482)">
+    <circle cx="1012" cy="482" r="46" fill="url(#champagneAura)"/>
+    <g opacity="0.92">
+      <path d="M1012,482 L1012,468 L1009,479 Z" fill="#FFF7E2"/>
+      <path d="M1012,482 L1026,482 L1015,479 Z" fill="#FFF0C8"/>
+      <path d="M1012,482 L1012,496 L1015,485 Z" fill="#E6B86C"/>
+      <path d="M1012,482 L998,482 L1009,485 Z" fill="#F2CE88"/>
+      <path d="M1012,482 L1012,468 L1015,479 Z" fill="#F6D79A"/>
+      <path d="M1012,482 L1026,482 L1015,485 Z" fill="#DCAB5C"/>
+      <path d="M1012,482 L1012,496 L1009,485 Z" fill="#F0CA82"/>
+      <path d="M1012,482 L998,482 L1009,479 Z" fill="#FFF5DA"/>
+    </g>
+    <circle cx="956" cy="436" r="2.6" fill="#FFE6A8" fill-opacity="0.72"/>
+    <circle cx="1058" cy="524" r="2.0" fill="#FFE29E" fill-opacity="0.54"/>
+  </g>
+
+  <!-- Hanging Glass Bauble Ornaments (unified scalloped crowns, glass physics & reflected pagehaul marks) -->
+  <g id="bannerOrnaments">
+    <!-- Ambient halo for Gold ornament placed OUTSIDE orbDropSm so it never casts a muddy circular shadow -->
+    <circle cx="1192" cy="112" r="64" fill="url(#rightGoldAura)"/>
+
+    <!-- Secondary Ruby Glass Bauble (upper center-left) -->
+    <g id="ornamentRuby" filter="url(#orbDropSm)">
+      <line x1="672" y1="0" x2="672" y2="46.2" stroke="#F4DFB4" stroke-opacity="0.62" stroke-width="1.2"/>
+      <circle cx="672" cy="49.5" r="3.6" fill="none" stroke="url(#capGold)" stroke-width="1.5"/>
+      <!-- Sculpted ribbed gold crown cap + top bevel -->
+      <path d="M665.2,52.0 L678.8,52.0 L680.2,57.6 Q672,59.8 663.8,57.6 Z" fill="url(#capGold)"/>
+      <ellipse cx="672" cy="52.1" rx="6.8" ry="1.2" fill="#FFF5DE" fill-opacity="0.62"/>
+      <line x1="667.5" y1="52.5" x2="667.0" y2="57.6" stroke="#583814" stroke-opacity="0.34" stroke-width="0.75"/>
+      <line x1="670.5" y1="52.5" x2="670.5" y2="58.2" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="0.75"/>
+      <line x1="674.5" y1="52.5" x2="674.5" y2="58.2" stroke="#583814" stroke-opacity="0.24" stroke-width="0.75"/>
+      <line x1="677.2" y1="52.5" x2="677.8" y2="57.6" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="0.75"/>
+      <path d="M663.8,57.6 Q672,59.8 680.2,57.6" fill="none" stroke="#583814" stroke-opacity="0.50" stroke-width="0.7"/>
+      <circle cx="672" cy="84" r="28" fill="url(#orbRubyBody)"/>
+      <g clip-path="url(#clipOrbRuby)">
+        <circle cx="672" cy="84" r="28" fill="url(#orbRubyRim)"/>
+        <circle cx="672" cy="84" r="28" fill="url(#orbRubyBottomBounce)"/>
+        <!-- Subtle neck contact shadow under crown cap -->
+        <ellipse cx="672" cy="58.0" rx="10.5" ry="4.0" fill="url(#capNeckShadow)"/>
+        <!-- Curved pagehaul mark reflected inside ruby glass -->
+        <g transform="translate(656.0, 68.0) rotate(-13 14 14) skewX(-6) scale(0.130, 0.124)" opacity="0.34">
+          
+      <path fill="#FFE6EC" d="M86.0664 100.243H78.38C75.1962 100.243 72.6152 102.824 72.6152 106.008C72.6152 109.192 75.1962 111.773 78.38 111.773H86.0664C89.2502 111.773 91.8311 109.192 91.8311 106.008C91.8311 102.824 89.2502 100.243 86.0664 100.243Z"/>
+      <path fill="#FFE6EC" d="M66.8518 106.008C66.8518 102.824 64.2708 100.243 61.087 100.243C57.9032 100.243 55.3223 102.824 55.3223 106.008C55.3223 109.192 57.9032 111.773 61.087 111.773C64.2708 111.773 66.8518 109.192 66.8518 106.008Z"/>
+      <path fill="#FFE6EC" d="M53.4012 130.028H51.4796C48.2958 130.028 45.7148 132.609 45.7148 135.793C45.7148 138.977 48.2958 141.558 51.4796 141.558H53.4012C56.585 141.558 59.1659 138.977 59.1659 135.793C59.1659 132.609 56.585 130.028 53.4012 130.028Z"/>
+      <path fill="#FFE6EC" d="M87.0301 130.028H71.6573C68.4736 130.028 65.8926 132.609 65.8926 135.793C65.8926 138.977 68.4736 141.558 71.6573 141.558H87.0301C90.2139 141.558 92.7949 138.977 92.7949 135.793C92.7949 132.609 90.2139 130.028 87.0301 130.028Z"/>
+      <path fill="#FFE6EC" d="M86.0664 159.812H78.38C75.1962 159.812 72.6152 162.392 72.6152 165.576C72.6152 168.76 75.1962 171.341 78.38 171.341H86.0664C89.2502 171.341 91.8311 168.76 91.8311 165.576C91.8311 162.392 89.2502 159.812 86.0664 159.812Z"/>
+      <path fill="#FFE6EC" d="M63.969 165.576C63.969 162.392 61.388 159.812 58.2042 159.812C55.0204 159.812 52.4395 162.392 52.4395 165.576C52.4395 168.76 55.0204 171.341 58.2042 171.341C61.388 171.341 63.969 168.76 63.969 165.576Z"/>
+      <path fill="#FFE6EC" d="M156.995 56.0469C159.886 56.047 162.671 57.1333 164.799 59.0899L199.559 91.0527C201.933 93.236 203.284 96.3145 203.284 99.5401V124.263C203.284 144.427 186.938 160.773 166.774 160.773H151.401C145.565 160.773 140.833 165.505 140.833 171.341V182.872C140.833 188.708 136.1 193.44 130.264 193.44H101.44C96.6648 193.44 92.793 189.568 92.793 184.792V175.185C92.793 174.124 93.6534 173.263 94.7146 173.263H112.009C116.254 173.263 119.695 169.822 119.695 165.577C119.695 161.332 116.254 157.89 112.009 157.89H94.7146C93.6534 157.89 92.793 157.03 92.793 155.969V145.401C92.793 144.339 93.6534 143.479 94.7146 143.479H134.107C138.352 143.479 141.794 140.037 141.794 135.792C141.794 131.547 138.352 128.106 134.107 128.106H94.7146C93.6534 128.106 92.793 127.246 92.793 126.184V115.615C92.793 114.554 93.6534 113.694 94.7146 113.694H112.009C116.254 113.694 119.695 110.252 119.695 106.007C119.695 101.762 116.254 98.3213 112.009 98.3213H94.7146C93.6534 98.3213 92.793 97.461 92.793 96.3997V62.7725C92.793 59.058 95.8042 56.0469 99.5186 56.0469H156.995Z"/>
+      <path fill="#FFB8C8" d="M156.996 56.0469C159.887 56.047 162.672 57.1333 164.8 59.0899L199.56 91.0527C201.934 93.236 203.285 96.3145 203.285 99.5401H163.412C159.87 99.5401 156.996 96.6665 156.996 93.1245V56.0469Z"/>
+        </g>
+        <!-- Curved glass specular sweep + twin catchlights + lower horizon arc -->
+        <path d="M647.0,78.0 Q651.0,59.0 672.0,57.5 Q658.0,64.0 653.0,82.0 Z" fill="url(#orbSpecSweep)"/>
+        <ellipse cx="660" cy="70" rx="8.0" ry="4.6" transform="rotate(-34 660 70)" fill="#FFFFFF" fill-opacity="0.36"/>
+        <circle cx="654.2" cy="75.8" r="2.0" fill="#FFFFFF" fill-opacity="0.46"/>
+        <path d="M663,107 Q680,108 693,93" fill="none" stroke="#FFD6DE" stroke-opacity="0.28" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+      <circle cx="672" cy="84" r="27.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="0.8"/>
+      <circle cx="672" cy="84" r="28" fill="none" stroke="url(#orbRubyStroke)" stroke-width="0.95"/>
+    </g>
+
+    <!-- Hero Sapphire Glass Bauble (shadow wrapper UNROTATED so shadow drops straight down!) -->
+    <g filter="url(#orbDrop)">
+      <g id="ornamentHero" transform="rotate(-10 776 0)">
+        <line x1="776" y1="0" x2="776" y2="75.2" stroke="#F7E5BE" stroke-opacity="0.72" stroke-width="1.4"/>
+        <!-- Bail collar + hanging ring + sculpted ribbed metallic crown cap -->
+        <circle cx="776" cy="81" r="6" fill="none" stroke="url(#capGold)" stroke-width="2.0"/>
+        <rect x="772.8" y="85.2" width="6.4" height="2.4" rx="1.0" fill="url(#capGold)"/>
+        <path d="M763,86 L789,86 L791,96 Q776,100.2 761,96 Z" fill="url(#capGold)"/>
+        <ellipse cx="776" cy="86.2" rx="13.0" ry="1.8" fill="#FFF5DE" fill-opacity="0.68"/>
+        <line x1="766" y1="87" x2="765" y2="96" stroke="#583814" stroke-opacity="0.35" stroke-width="1.0"/>
+        <line x1="772" y1="87" x2="772" y2="97" stroke="#FFFFFF" stroke-opacity="0.48" stroke-width="1.0"/>
+        <line x1="780" y1="87" x2="780" y2="97" stroke="#583814" stroke-opacity="0.28" stroke-width="1.0"/>
+        <line x1="785" y1="87" x2="786" y2="96" stroke="#FFFFFF" stroke-opacity="0.36" stroke-width="1.0"/>
+        <path d="M761,96 Q776,100.2 791,96" fill="none" stroke="#583814" stroke-opacity="0.52" stroke-width="0.9"/>
+
+        <!-- Glass Sphere -->
+        <circle cx="776" cy="148" r="56" fill="url(#orbHeroBody)"/>
+        <g clip-path="url(#clipOrbHero)">
+          <circle cx="776" cy="148" r="56" fill="url(#orbHeroRim)"/>
+          <circle cx="776" cy="148" r="56" fill="url(#orbHeroBottomBounce)"/>
+          <!-- Neck contact shadow beneath crown cap -->
+          <ellipse cx="776" cy="96.5" rx="18" ry="6.2" fill="url(#capNeckShadow)"/>
+          <!-- Soft studio window reflection halo behind the reflected logo -->
+          <ellipse cx="759" cy="130" rx="28" ry="22" transform="rotate(-18 759 130)" fill="#B4B8FF" fill-opacity="0.14"/>
+          <!-- pagehaul logo mark reflected inside the curved sapphire glass -->
+          <g transform="translate(738, 114) rotate(-13 36 36) skewX(-7) scale(0.275, 0.258)" opacity="0.52">
+            
+      <path fill="#F2F6FF" d="M86.0664 100.243H78.38C75.1962 100.243 72.6152 102.824 72.6152 106.008C72.6152 109.192 75.1962 111.773 78.38 111.773H86.0664C89.2502 111.773 91.8311 109.192 91.8311 106.008C91.8311 102.824 89.2502 100.243 86.0664 100.243Z"/>
+      <path fill="#F2F6FF" d="M66.8518 106.008C66.8518 102.824 64.2708 100.243 61.087 100.243C57.9032 100.243 55.3223 102.824 55.3223 106.008C55.3223 109.192 57.9032 111.773 61.087 111.773C64.2708 111.773 66.8518 109.192 66.8518 106.008Z"/>
+      <path fill="#F2F6FF" d="M53.4012 130.028H51.4796C48.2958 130.028 45.7148 132.609 45.7148 135.793C45.7148 138.977 48.2958 141.558 51.4796 141.558H53.4012C56.585 141.558 59.1659 138.977 59.1659 135.793C59.1659 132.609 56.585 130.028 53.4012 130.028Z"/>
+      <path fill="#F2F6FF" d="M87.0301 130.028H71.6573C68.4736 130.028 65.8926 132.609 65.8926 135.793C65.8926 138.977 68.4736 141.558 71.6573 141.558H87.0301C90.2139 141.558 92.7949 138.977 92.7949 135.793C92.7949 132.609 90.2139 130.028 87.0301 130.028Z"/>
+      <path fill="#F2F6FF" d="M86.0664 159.812H78.38C75.1962 159.812 72.6152 162.392 72.6152 165.576C72.6152 168.76 75.1962 171.341 78.38 171.341H86.0664C89.2502 171.341 91.8311 168.76 91.8311 165.576C91.8311 162.392 89.2502 159.812 86.0664 159.812Z"/>
+      <path fill="#F2F6FF" d="M63.969 165.576C63.969 162.392 61.388 159.812 58.2042 159.812C55.0204 159.812 52.4395 162.392 52.4395 165.576C52.4395 168.76 55.0204 171.341 58.2042 171.341C61.388 171.341 63.969 168.76 63.969 165.576Z"/>
+      <path fill="#F2F6FF" d="M156.995 56.0469C159.886 56.047 162.671 57.1333 164.799 59.0899L199.559 91.0527C201.933 93.236 203.284 96.3145 203.284 99.5401V124.263C203.284 144.427 186.938 160.773 166.774 160.773H151.401C145.565 160.773 140.833 165.505 140.833 171.341V182.872C140.833 188.708 136.1 193.44 130.264 193.44H101.44C96.6648 193.44 92.793 189.568 92.793 184.792V175.185C92.793 174.124 93.6534 173.263 94.7146 173.263H112.009C116.254 173.263 119.695 169.822 119.695 165.577C119.695 161.332 116.254 157.89 112.009 157.89H94.7146C93.6534 157.89 92.793 157.03 92.793 155.969V145.401C92.793 144.339 93.6534 143.479 94.7146 143.479H134.107C138.352 143.479 141.794 140.037 141.794 135.792C141.794 131.547 138.352 128.106 134.107 128.106H94.7146C93.6534 128.106 92.793 127.246 92.793 126.184V115.615C92.793 114.554 93.6534 113.694 94.7146 113.694H112.009C116.254 113.694 119.695 110.252 119.695 106.007C119.695 101.762 116.254 98.3213 112.009 98.3213H94.7146C93.6534 98.3213 92.793 97.461 92.793 96.3997V62.7725C92.793 59.058 95.8042 56.0469 99.5186 56.0469H156.995Z"/>
+      <path fill="#BFD6FF" d="M156.996 56.0469C159.887 56.047 162.672 57.1333 164.8 59.0899L199.56 91.0527C201.934 93.236 203.285 96.3145 203.285 99.5401H163.412C159.87 99.5401 156.996 96.6665 156.996 93.1245V56.0469Z"/>
+          </g>
+          <!-- Sweeping curved glass specular arc OVER the reflected logo -->
+          <path d="M726,136 Q734,98 776,95 Q748,108 738,144 Z" fill="url(#orbSpecSweep)"/>
+          <!-- Twin softbox catchlights + lower-right horizon reflection arc -->
+          <ellipse cx="745" cy="112" rx="11" ry="5.2" transform="rotate(-38 745 112)" fill="#FFFFFF" fill-opacity="0.44"/>
+          <circle cx="733" cy="126" r="3.1" fill="#FFFFFF" fill-opacity="0.48"/>
+          <path d="M758,194 Q792,196 818,166" fill="none" stroke="#C8DCFF" stroke-opacity="0.30" stroke-width="2.2" stroke-linecap="round"/>
+        </g>
+        <!-- Inner Fresnel rim ring + directional outer glass edge -->
+        <circle cx="776" cy="148" r="54.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="0.9"/>
+        <circle cx="776" cy="148" r="56" fill="none" stroke="url(#orbHeroStroke)" stroke-width="1.15"/>
+      </g>
+    </g>
+
+    <!-- Far-Right Jewel-Glass Amber/Gold Bauble (nudged right +10px for 47px tree breathing room) -->
+    <g id="ornamentGold" filter="url(#orbDropSm)">
+      <line x1="1192" y1="0" x2="1192" y2="75.4" stroke="#F7E5BE" stroke-opacity="0.60" stroke-width="1.2"/>
+      <circle cx="1192" cy="79" r="3.8" fill="none" stroke="url(#capGold)" stroke-width="1.4"/>
+      <!-- Sculpted ribbed gold crown cap + top bevel -->
+      <path d="M1185.2,81.4 L1198.8,81.4 L1200.2,86.8 Q1192,89.0 1183.8,86.8 Z" fill="url(#capGold)"/>
+      <ellipse cx="1192" cy="81.5" rx="6.8" ry="1.2" fill="#FFF5DE" fill-opacity="0.64"/>
+      <line x1="1187.5" y1="81.9" x2="1187.0" y2="86.8" stroke="#583814" stroke-opacity="0.34" stroke-width="0.75"/>
+      <line x1="1190.5" y1="81.9" x2="1190.5" y2="87.4" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="0.75"/>
+      <line x1="1194.5" y1="81.9" x2="1194.5" y2="87.4" stroke="#583814" stroke-opacity="0.24" stroke-width="0.75"/>
+      <line x1="1197.2" y1="81.9" x2="1197.8" y2="86.8" stroke="#FFFFFF" stroke-opacity="0.30" stroke-width="0.75"/>
+      <path d="M1183.8,86.8 Q1192,89.0 1200.2,86.8" fill="none" stroke="#583814" stroke-opacity="0.50" stroke-width="0.7"/>
+      <circle cx="1192" cy="112" r="27" fill="url(#orbGoldBody)"/>
+      <g clip-path="url(#clipOrbGold)">
+        <circle cx="1192" cy="112" r="27" fill="url(#orbGoldRim)"/>
+        <circle cx="1192" cy="112" r="27" fill="url(#orbGoldBottomBounce)"/>
+        <!-- Neck contact shadow beneath crown cap -->
+        <ellipse cx="1192" cy="87.2" rx="10.2" ry="3.8" fill="url(#capNeckShadow)"/>
+        <!-- Subtle curved pagehaul mark reflected inside amber-gold glass -->
+        <g transform="translate(1177.0, 97.0) rotate(-12 14 14) skewX(-6) scale(0.128, 0.122)" opacity="0.30">
+          
+      <path fill="#FFFBF0" d="M86.0664 100.243H78.38C75.1962 100.243 72.6152 102.824 72.6152 106.008C72.6152 109.192 75.1962 111.773 78.38 111.773H86.0664C89.2502 111.773 91.8311 109.192 91.8311 106.008C91.8311 102.824 89.2502 100.243 86.0664 100.243Z"/>
+      <path fill="#FFFBF0" d="M66.8518 106.008C66.8518 102.824 64.2708 100.243 61.087 100.243C57.9032 100.243 55.3223 102.824 55.3223 106.008C55.3223 109.192 57.9032 111.773 61.087 111.773C64.2708 111.773 66.8518 109.192 66.8518 106.008Z"/>
+      <path fill="#FFFBF0" d="M53.4012 130.028H51.4796C48.2958 130.028 45.7148 132.609 45.7148 135.793C45.7148 138.977 48.2958 141.558 51.4796 141.558H53.4012C56.585 141.558 59.1659 138.977 59.1659 135.793C59.1659 132.609 56.585 130.028 53.4012 130.028Z"/>
+      <path fill="#FFFBF0" d="M87.0301 130.028H71.6573C68.4736 130.028 65.8926 132.609 65.8926 135.793C65.8926 138.977 68.4736 141.558 71.6573 141.558H87.0301C90.2139 141.558 92.7949 138.977 92.7949 135.793C92.7949 132.609 90.2139 130.028 87.0301 130.028Z"/>
+      <path fill="#FFFBF0" d="M86.0664 159.812H78.38C75.1962 159.812 72.6152 162.392 72.6152 165.576C72.6152 168.76 75.1962 171.341 78.38 171.341H86.0664C89.2502 171.341 91.8311 168.76 91.8311 165.576C91.8311 162.392 89.2502 159.812 86.0664 159.812Z"/>
+      <path fill="#FFFBF0" d="M63.969 165.576C63.969 162.392 61.388 159.812 58.2042 159.812C55.0204 159.812 52.4395 162.392 52.4395 165.576C52.4395 168.76 55.0204 171.341 58.2042 171.341C61.388 171.341 63.969 168.76 63.969 165.576Z"/>
+      <path fill="#FFFBF0" d="M156.995 56.0469C159.886 56.047 162.671 57.1333 164.799 59.0899L199.559 91.0527C201.933 93.236 203.284 96.3145 203.284 99.5401V124.263C203.284 144.427 186.938 160.773 166.774 160.773H151.401C145.565 160.773 140.833 165.505 140.833 171.341V182.872C140.833 188.708 136.1 193.44 130.264 193.44H101.44C96.6648 193.44 92.793 189.568 92.793 184.792V175.185C92.793 174.124 93.6534 173.263 94.7146 173.263H112.009C116.254 173.263 119.695 169.822 119.695 165.577C119.695 161.332 116.254 157.89 112.009 157.89H94.7146C93.6534 157.89 92.793 157.03 92.793 155.969V145.401C92.793 144.339 93.6534 143.479 94.7146 143.479H134.107C138.352 143.479 141.794 140.037 141.794 135.792C141.794 131.547 138.352 128.106 134.107 128.106H94.7146C93.6534 128.106 92.793 127.246 92.793 126.184V115.615C92.793 114.554 93.6534 113.694 94.7146 113.694H112.009C116.254 113.694 119.695 110.252 119.695 106.007C119.695 101.762 116.254 98.3213 112.009 98.3213H94.7146C93.6534 98.3213 92.793 97.461 92.793 96.3997V62.7725C92.793 59.058 95.8042 56.0469 99.5186 56.0469H156.995Z"/>
+      <path fill="#FFE8A8" d="M156.996 56.0469C159.887 56.047 162.672 57.1333 164.8 59.0899L199.56 91.0527C201.934 93.236 203.285 96.3145 203.285 99.5401H163.412C159.87 99.5401 156.996 96.6665 156.996 93.1245V56.0469Z"/>
+        </g>
+        <!-- Curved specular sweep + aligned catchlight + secondary dot + horizon arc -->
+        <path d="M1168.0,106.5 Q1172.0,88.0 1192.0,86.5 Q1178.5,93.0 1173.8,110.5 Z" fill="url(#orbSpecSweep)"/>
+        <ellipse cx="1181" cy="98" rx="8.0" ry="4.5" transform="rotate(-34 1181 98)" fill="#FFFFFF" fill-opacity="0.40"/>
+        <circle cx="1175.0" cy="104.0" r="2.0" fill="#FFFFFF" fill-opacity="0.46"/>
+        <path d="M1183,134 Q1200,135 1212,121" fill="none" stroke="#FFF2CC" stroke-opacity="0.30" stroke-width="1.5" stroke-linecap="round"/>
+      </g>
+      <circle cx="1192" cy="112" r="26.2" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="0.8"/>
+      <circle cx="1192" cy="112" r="27" fill="none" stroke="url(#orbGoldStroke)" stroke-width="0.95"/>
+    </g>
+  </g>
+
+  <!-- RIGHT: Signature 5-tier folded cotton paper Christmas tree (all labels outlined to pure paths) -->
+  <g id="bannerTreeAssembly" transform="translate(1022, 18) scale(0.278) translate(-600, -182)">
+    <!-- Layer 1: Obsidian-Indigo Trunk Plinth -->
+    <ellipse cx="600" cy="1268" rx="185" ry="28" fill="url(#floorShadowWide)"/>
+    <g id="trunk">
+      <path d="M556,1184 L644,1184 L655.4,1264.0 Q656.0,1268.0 652.0,1268.0 L548.0,1268.0 Q544.0,1268.0 544.6,1264.0 Z" fill="url(#cliBarGrad)"/>
+      <g clip-path="url(#clipTrunk)">
+        <rect x="536" y="1180" width="128" height="92" fill="url(#trunkContactAO)"/>
+        <line x1="644" y1="1184" x2="655.4" y2="1265.0" stroke="url(#trunkRimRight)" stroke-width="1.8"/>
+        <!-- Replaced zero-height line with crisp rect so objectBoundingBox gradient renders everywhere -->
+        <rect x="546.5" y="1266.5" width="107" height="1.4" fill="url(#trunkBaseBevel)"/>
+      </g>
+    </g>
+
+    <!-- Layer 1b: 5-Tier Folded Cotton Paper Pine -->
+    <g id="tier5">
+      <g transform="translate(0, 20)">
+        <path d="M352.0,964.0 L848.0,964.0 L945.2,1130.0 L919.2,1186.0 L222.0,1186.0 Z" fill="#0B0B32" fill-opacity="0.48" filter="url(#sheetBlurHeavy)"/>
+      </g>
+      <path d="M352.0,964.0 L848.0,964.0 L945.2,1130.0 L919.2,1186.0 L222.0,1186.0 Z" fill="url(#paperSheet)"/>
+      <g clip-path="url(#clip_tier5)">
+        <g transform="translate(0, 10)">
+          <polygon points="414.0,790.0 786.0,790.0 912.0,1004.0 342.6,1004.0 318.6,952.0" fill="#0B0B32" fill-opacity="0.22" filter="url(#castOnPaperAO)"/>
+        </g>
+        <path d="M565.46 1110.58Q564.66 1110.58 564.14 1110.26Q563.62 1109.94 563.32 1109.4Q563.01 1108.87 562.89 1108.17Q562.77 1107.47 562.77 1106.72V1106.36Q562.77 1105.62 562.89 1104.93Q563.02 1104.23 563.33 1103.69Q563.63 1103.15 564.15 1102.83Q564.66 1102.51 565.45 1102.51Q565.99 1102.51 566.44 1102.69Q566.9 1102.88 567.22 1103.19Q567.54 1103.5 567.71 1103.93Q567.88 1104.36 567.85 1104.84H570.99Q571.01 1103.69 570.61 1102.77Q570.2 1101.84 569.47 1101.18Q568.73 1100.53 567.71 1100.18Q566.69 1099.82 565.5 1099.82Q564 1099.82 562.87 1100.33Q561.74 1100.85 560.97 1101.73Q560.21 1102.62 559.83 1103.81Q559.44 1105 559.44 1106.36V1106.72Q559.44 1108.08 559.83 1109.27Q560.22 1110.46 560.99 1111.35Q561.74 1112.23 562.88 1112.74Q564.01 1113.25 565.52 1113.25Q566.63 1113.25 567.63 1112.9Q568.63 1112.55 569.38 1111.92Q570.14 1111.3 570.58 1110.44Q571.01 1109.58 570.99 1108.57H567.85Q567.88 1109.03 567.69 1109.4Q567.51 1109.77 567.17 1110.03Q566.84 1110.3 566.39 1110.44Q565.95 1110.58 565.46 1110.58ZM586.33 1099.82Q585.02 1099.82 583.92 1100.44Q582.82 1101.07 582.03 1102.17L582.01 1101.89L581.88 1100.06H578.78V1113.0H582.11V1105.22Q582.33 1104.67 582.68 1104.27Q583.03 1103.86 583.52 1103.6Q583.92 1103.37 584.44 1103.26Q584.96 1103.14 585.61 1103.14Q586.23 1103.14 586.92 1103.22Q587.61 1103.3 588.27 1103.45L588.76 1100.14Q588.36 1100.02 587.72 1099.92Q587.08 1099.82 586.33 1099.82ZM602.42 1113.0H605.8V1112.8Q605.54 1112.31 605.41 1111.62Q605.28 1110.94 605.28 1109.9V1104.35Q605.28 1103.23 604.86 1102.37Q604.44 1101.52 603.7 1100.95Q602.96 1100.39 601.95 1100.1Q600.94 1099.82 599.77 1099.82Q598.46 1099.82 597.45 1100.15Q596.44 1100.47 595.75 1101.04Q595.04 1101.6 594.68 1102.34Q594.31 1103.08 594.31 1103.91H597.64Q597.64 1103.56 597.74 1103.27Q597.84 1102.99 598.06 1102.78Q598.3 1102.56 598.68 1102.43Q599.06 1102.31 599.59 1102.31Q600.19 1102.31 600.63 1102.45Q601.08 1102.6 601.38 1102.88Q601.67 1103.14 601.81 1103.51Q601.96 1103.87 601.96 1104.33V1105.09H600.1Q598.67 1105.09 597.56 1105.35Q596.45 1105.61 595.7 1106.1Q594.86 1106.64 594.44 1107.47Q594.02 1108.3 594.02 1109.38Q594.02 1110.21 594.36 1110.92Q594.69 1111.64 595.29 1112.15Q595.89 1112.67 596.72 1112.95Q597.55 1113.24 598.55 1113.24Q599.16 1113.24 599.68 1113.13Q600.21 1113.01 600.65 1112.81Q601.08 1112.62 601.44 1112.35Q601.8 1112.09 602.08 1111.79Q602.14 1112.14 602.22 1112.45Q602.3 1112.76 602.42 1113.0ZM599.25 1110.67Q598.79 1110.67 598.43 1110.55Q598.08 1110.44 597.84 1110.25Q597.6 1110.05 597.48 1109.75Q597.35 1109.46 597.35 1109.11Q597.35 1108.67 597.52 1108.29Q597.69 1107.92 598.03 1107.64Q598.38 1107.38 598.93 1107.23Q599.48 1107.08 600.26 1107.08H601.96V1109.3Q601.81 1109.55 601.56 1109.8Q601.31 1110.05 600.96 1110.24Q600.62 1110.43 600.19 1110.55Q599.75 1110.67 599.25 1110.67ZM612.59 1113.0H615.51L616.89 1106.09L617.15 1104.77L617.43 1106.09L618.85 1113.0H621.77L624.09 1100.06H621.04L620.08 1107.69L619.92 1108.94L619.69 1107.71L618.29 1100.06H616.06L614.66 1107.75L614.44 1108.98L614.28 1107.75L613.31 1100.06H610.27ZM629.63 1094.62V1097.34H633.51V1110.3H629.63V1113.0H640.58V1110.3H636.87V1094.62Z" fill="#2E2EC0" fill-opacity="0.96"/>
+        <polygon points="936.0,1138.0 890.0,1155.0 917.2,1186.0" fill="#0B0B32" fill-opacity="0.24" filter="url(#dogEarAO)"/>
+      </g>
+      <path d="M945.2,1130.0 Q920.0,1139.0 894.0,1148.0 Q906.8,1167.2 919.2,1186.0 Z" fill="url(#dogEarGrad)"/>
+      <path d="M945.2,1130.0 Q931.6,1158.0 919.2,1186.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1.05" stroke-linecap="round"/>
+    </g>
+
+    <g id="tier4">
+      <g transform="translate(0, 15)">
+        <path d="M414.0,790.0 L786.0,790.0 L912.0,1004.0 L342.6,1004.0 L318.6,952.0 Z" fill="#0B0B32" fill-opacity="0.38" filter="url(#sheetBlurMed)"/>
+      </g>
+      <path d="M414.0,790.0 L786.0,790.0 L912.0,1004.0 L342.6,1004.0 L318.6,952.0 Z" fill="url(#paperSheet)"/>
+      <g clip-path="url(#clip_tier4)">
+        <g transform="translate(0, 10)">
+          <polygon points="476.0,622.0 724.0,622.0 819.2,778.0 799.8,822.0 354.0,822.0" fill="#0B0B32" fill-opacity="0.22" filter="url(#castOnPaperAO)"/>
+        </g>
+        <path d="M559.43 925.45Q559.43 925.75 559.28 926Q559.13 926.25 558.83 926.44Q558.52 926.63 558.04 926.74Q557.55 926.86 556.91 926.86Q556.37 926.86 555.86 926.75Q555.35 926.64 554.96 926.4Q554.56 926.18 554.31 925.8Q554.06 925.42 554.02 924.9H550.85Q550.85 925.69 551.24 926.47Q551.63 927.25 552.38 927.86Q553.14 928.49 554.26 928.87Q555.37 929.25 556.83 929.25Q558.16 929.25 559.24 928.96Q560.31 928.67 561.08 928.14Q561.83 927.61 562.25 926.89Q562.66 926.16 562.66 925.3Q562.66 924.37 562.25 923.69Q561.83 923.02 561.1 922.54Q560.37 922.07 559.37 921.77Q558.36 921.48 557.19 921.28Q556.38 921.16 555.85 921Q555.33 920.84 555.03 920.64Q554.72 920.45 554.6 920.2Q554.48 919.96 554.48 919.67Q554.48 919.38 554.61 919.12Q554.75 918.87 555.02 918.68Q555.3 918.46 555.76 918.34Q556.21 918.22 556.82 918.22Q557.54 918.22 558.05 918.4Q558.56 918.58 558.86 918.88Q559.07 919.11 559.18 919.39Q559.29 919.67 559.29 919.99H562.61Q562.61 919.09 562.22 918.33Q561.82 917.56 561.08 917Q560.33 916.45 559.25 916.13Q558.17 915.82 556.82 915.82Q555.53 915.82 554.5 916.14Q553.47 916.46 552.75 917.01Q552.04 917.56 551.65 918.29Q551.27 919.02 551.27 919.82Q551.27 920.65 551.65 921.28Q552.02 921.92 552.69 922.4Q553.36 922.89 554.3 923.23Q555.24 923.57 556.38 923.8Q557.28 923.96 557.86 924.13Q558.45 924.3 558.81 924.49Q559.15 924.69 559.29 924.92Q559.43 925.15 559.43 925.45ZM574.11 926.58Q573.31 926.58 572.79 926.26Q572.27 925.94 571.97 925.4Q571.66 924.87 571.54 924.17Q571.42 923.47 571.42 922.72V922.36Q571.42 921.62 571.55 920.93Q571.67 920.23 571.98 919.69Q572.28 919.15 572.8 918.83Q573.31 918.51 574.1 918.51Q574.64 918.51 575.09 918.69Q575.55 918.88 575.87 919.19Q576.19 919.5 576.36 919.93Q576.53 920.36 576.5 920.84H579.64Q579.66 919.69 579.26 918.77Q578.85 917.84 578.12 917.18Q577.38 916.53 576.36 916.18Q575.34 915.82 574.15 915.82Q572.65 915.82 571.52 916.33Q570.39 916.85 569.63 917.73Q568.86 918.62 568.48 919.81Q568.09 921 568.09 922.36V922.72Q568.09 924.08 568.48 925.27Q568.87 926.46 569.64 927.35Q570.39 928.23 571.53 928.74Q572.66 929.25 574.17 929.25Q575.28 929.25 576.28 928.9Q577.28 928.55 578.04 927.92Q578.79 927.3 579.23 926.44Q579.66 925.58 579.64 924.57H576.5Q576.53 925.03 576.34 925.4Q576.16 925.77 575.82 926.03Q575.49 926.3 575.05 926.44Q574.6 926.58 574.11 926.58ZM594.98 915.82Q593.68 915.82 592.58 916.44Q591.47 917.07 590.68 918.17L590.66 917.89L590.53 916.06H587.43V929.0H590.76V921.22Q590.98 920.67 591.33 920.27Q591.68 919.86 592.17 919.6Q592.58 919.37 593.1 919.26Q593.62 919.14 594.26 919.14Q594.88 919.14 595.57 919.22Q596.26 919.3 596.92 919.45L597.41 916.14Q597.01 916.02 596.37 915.92Q595.73 915.82 594.98 915.82ZM611.07 929.0H614.45V928.8Q614.2 928.31 614.06 927.62Q613.93 926.94 613.93 925.9V920.35Q613.93 919.23 613.51 918.37Q613.1 917.52 612.35 916.95Q611.61 916.39 610.6 916.1Q609.59 915.82 608.42 915.82Q607.11 915.82 606.1 916.15Q605.09 916.47 604.4 917.04Q603.69 917.6 603.33 918.34Q602.96 919.08 602.96 919.91H606.29Q606.29 919.56 606.39 919.27Q606.49 918.99 606.71 918.78Q606.95 918.56 607.33 918.43Q607.71 918.31 608.24 918.31Q608.84 918.31 609.29 918.45Q609.73 918.6 610.03 918.88Q610.32 919.14 610.46 919.51Q610.61 919.87 610.61 920.33V921.09H608.75Q607.32 921.09 606.21 921.35Q605.1 921.61 604.35 922.1Q603.51 922.64 603.09 923.47Q602.68 924.3 602.68 925.38Q602.68 926.21 603.01 926.92Q603.35 927.64 603.94 928.15Q604.54 928.67 605.37 928.95Q606.2 929.24 607.2 929.24Q607.81 929.24 608.33 929.13Q608.86 929.01 609.3 928.81Q609.73 928.62 610.09 928.35Q610.45 928.09 610.73 927.79Q610.79 928.14 610.87 928.45Q610.95 928.76 611.07 929.0ZM607.9 926.67Q607.44 926.67 607.08 926.55Q606.73 926.44 606.49 926.25Q606.25 926.05 606.13 925.75Q606 925.46 606 925.11Q606 924.67 606.17 924.29Q606.34 923.92 606.68 923.64Q607.03 923.38 607.58 923.23Q608.13 923.08 608.91 923.08H610.61V925.3Q610.46 925.55 610.21 925.8Q609.96 926.05 609.61 926.24Q609.27 926.43 608.84 926.55Q608.41 926.67 607.9 926.67ZM620.34 933.98H623.66V927.88Q623.89 928.13 624.14 928.33Q624.39 928.53 624.67 928.7Q625.13 928.96 625.68 929.1Q626.22 929.24 626.87 929.24Q628.09 929.24 629.03 928.74Q629.98 928.23 630.63 927.35Q631.26 926.48 631.59 925.27Q631.92 924.06 631.92 922.65V922.4Q631.92 920.93 631.59 919.71Q631.26 918.5 630.61 917.62Q629.97 916.76 629.02 916.29Q628.08 915.82 626.84 915.82Q626.25 915.82 625.73 915.94Q625.21 916.07 624.78 916.3Q624.42 916.49 624.11 916.74Q623.79 917 623.53 917.32L623.41 916.06H620.34ZM628.59 922.4V922.65Q628.59 923.45 628.45 924.16Q628.3 924.87 627.99 925.41Q627.68 925.95 627.19 926.26Q626.69 926.57 625.98 926.57Q625.54 926.57 625.18 926.48Q624.82 926.39 624.55 926.22Q624.26 926.05 624.04 925.79Q623.82 925.54 623.66 925.23V919.82Q623.83 919.49 624.06 919.24Q624.3 918.99 624.61 918.82Q624.88 918.68 625.22 918.6Q625.55 918.52 625.96 918.52Q626.67 918.52 627.16 918.82Q627.66 919.12 627.98 919.63Q628.29 920.16 628.44 920.87Q628.59 921.58 628.59 922.4ZM643.87 929.24Q645.75 929.24 647.13 928.51Q648.5 927.78 649.14 926.88L647.47 925.09Q646.9 925.83 645.98 926.2Q645.06 926.57 644.08 926.57Q643.38 926.57 642.8 926.36Q642.21 926.14 641.75 925.75Q641.31 925.36 641.05 924.89Q640.79 924.42 640.62 923.64V923.6H649.4V922.19Q649.4 920.77 649 919.59Q648.61 918.41 647.86 917.58Q647.09 916.74 646 916.28Q644.9 915.82 643.5 915.82Q642.15 915.82 641 916.31Q639.85 916.8 639.02 917.68Q638.18 918.57 637.71 919.79Q637.24 921.02 637.24 922.5V922.98Q637.24 924.29 637.72 925.43Q638.19 926.57 639.06 927.41Q639.94 928.26 641.16 928.75Q642.38 929.24 643.87 929.24ZM643.48 918.51Q644.11 918.51 644.6 918.71Q645.08 918.9 645.42 919.24Q645.75 919.59 645.94 920.05Q646.13 920.52 646.13 921.04V921.31H640.68Q640.8 920.67 641.04 920.16Q641.28 919.65 641.64 919.27Q641.98 918.9 642.45 918.71Q642.92 918.51 643.48 918.51Z" fill="#2E2EC0" fill-opacity="0.98"/>
+        <polygon points="324.0,958.0 364.0,975.0 340.6,1004.0" fill="#0B0B32" fill-opacity="0.24" filter="url(#dogEarAO)"/>
+      </g>
+      <path d="M318.6,952.0 Q342.2,960.0 366.0,968.0 Q354.2,986.0 342.6,1004.0 Z" fill="url(#dogEarGrad)"/>
+      <path d="M318.6,952.0 Q330.8,978.0 342.6,1004.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1.05" stroke-linecap="round"/>
+    </g>
+
+    <g id="tier3">
+      <g transform="translate(0, 14)">
+        <path d="M476.0,622.0 L724.0,622.0 L819.2,778.0 L799.8,822.0 L354.0,822.0 Z" fill="#0B0B32" fill-opacity="0.36" filter="url(#sheetBlurMed)"/>
+      </g>
+      <path d="M476.0,622.0 L724.0,622.0 L819.2,778.0 L799.8,822.0 L354.0,822.0 Z" fill="url(#paperSheet)"/>
+      <g clip-path="url(#clip_tier3)">
+        <g transform="translate(0, 10)">
+          <polygon points="535.0,466.0 665.0,466.0 777.0,654.0 460.8,654.0 444.4,618.0" fill="#0B0B32" fill-opacity="0.22" filter="url(#castOnPaperAO)"/>
+        </g>
+        <path d="M548.71 753.24Q550.59 753.24 551.96 752.51Q553.34 751.78 553.97 750.88L552.31 749.09Q551.74 749.83 550.81 750.2Q549.89 750.57 548.91 750.57Q548.22 750.57 547.63 750.36Q547.05 750.14 546.59 749.75Q546.15 749.36 545.89 748.89Q545.62 748.42 545.46 747.64V747.6H554.24V746.19Q554.24 744.77 553.84 743.59Q553.45 742.41 552.69 741.58Q551.93 740.74 550.83 740.28Q549.74 739.82 548.34 739.82Q546.99 739.82 545.84 740.31Q544.69 740.8 543.85 741.68Q543.01 742.57 542.55 743.79Q542.08 745.02 542.08 746.5V746.98Q542.08 748.29 542.55 749.43Q543.03 750.57 543.9 751.41Q544.77 752.26 545.99 752.75Q547.21 753.24 548.71 753.24ZM548.31 742.51Q548.95 742.51 549.43 742.71Q549.92 742.9 550.25 743.24Q550.59 743.59 550.78 744.05Q550.97 744.52 550.97 745.04V745.31H545.51Q545.63 744.67 545.87 744.16Q546.11 743.65 546.47 743.27Q546.82 742.9 547.29 742.71Q547.75 742.51 548.31 742.51ZM565.65 744.1 562.85 740.06H559.28L563.61 746.41L559.11 753.0H562.71L565.66 748.77L568.64 753.0H572.23L567.73 746.41L572.08 740.06H568.5ZM583.13 736.89H579.81V740.06H576.85V742.51H579.81V748.39Q579.81 749.67 580.14 750.59Q580.48 751.5 581.1 752.09Q581.71 752.69 582.58 752.97Q583.45 753.25 584.51 753.25Q585.06 753.25 585.63 753.2Q586.2 753.14 586.72 753.05Q587.25 752.95 587.72 752.8Q588.18 752.65 588.53 752.45L588.21 750.16Q587.98 750.22 587.66 750.28Q587.35 750.34 586.99 750.39Q586.62 750.45 586.21 750.49Q585.81 750.52 585.43 750.52Q584.9 750.52 584.48 750.4Q584.06 750.28 583.76 750Q583.46 749.72 583.3 749.25Q583.13 748.78 583.13 748.07V742.51H587.97V740.06H583.13ZM603.63 739.82Q602.33 739.82 601.23 740.44Q600.13 741.07 599.34 742.17L599.31 741.89L599.18 740.06H596.08V753.0H599.41V745.22Q599.64 744.67 599.98 744.27Q600.33 743.86 600.82 743.6Q601.23 743.37 601.75 743.26Q602.27 743.14 602.91 743.14Q603.54 743.14 604.22 743.22Q604.91 743.3 605.57 743.45L606.06 740.14Q605.66 740.02 605.02 739.92Q604.38 739.82 603.63 739.82ZM619.72 753.0H623.1V752.8Q622.85 752.31 622.72 751.62Q622.58 750.94 622.58 749.9V744.35Q622.58 743.23 622.17 742.37Q621.75 741.52 621 740.95Q620.26 740.39 619.25 740.1Q618.24 739.82 617.07 739.82Q615.77 739.82 614.75 740.15Q613.74 740.47 613.05 741.04Q612.34 741.6 611.98 742.34Q611.61 743.08 611.61 743.91H614.94Q614.94 743.56 615.04 743.27Q615.14 742.99 615.36 742.78Q615.6 742.56 615.98 742.43Q616.36 742.31 616.89 742.31Q617.49 742.31 617.94 742.45Q618.39 742.6 618.68 742.88Q618.97 743.14 619.11 743.51Q619.26 743.87 619.26 744.33V745.09H617.4Q615.97 745.09 614.86 745.35Q613.76 745.61 613 746.1Q612.16 746.64 611.75 747.47Q611.33 748.3 611.33 749.38Q611.33 750.21 611.66 750.92Q612 751.64 612.59 752.15Q613.19 752.67 614.02 752.95Q614.86 753.24 615.85 753.24Q616.46 753.24 616.99 753.13Q617.51 753.01 617.95 752.81Q618.39 752.62 618.74 752.35Q619.1 752.09 619.38 751.79Q619.44 752.14 619.52 752.45Q619.61 752.76 619.72 753.0ZM616.55 750.67Q616.09 750.67 615.74 750.55Q615.38 750.44 615.14 750.25Q614.9 750.05 614.78 749.75Q614.65 749.46 614.65 749.11Q614.65 748.67 614.82 748.29Q614.99 747.92 615.33 747.64Q615.68 747.38 616.23 747.23Q616.78 747.08 617.56 747.08H619.26V749.3Q619.11 749.55 618.86 749.8Q618.61 750.05 618.27 750.24Q617.92 750.43 617.49 750.55Q617.06 750.67 616.55 750.67ZM634.67 750.58Q633.87 750.58 633.35 750.26Q632.83 749.94 632.53 749.4Q632.22 748.87 632.1 748.17Q631.98 747.47 631.98 746.72V746.36Q631.98 745.62 632.1 744.93Q632.23 744.23 632.54 743.69Q632.84 743.15 633.35 742.83Q633.87 742.51 634.66 742.51Q635.2 742.51 635.65 742.69Q636.11 742.88 636.43 743.19Q636.75 743.5 636.92 743.93Q637.09 744.36 637.06 744.84H640.2Q640.22 743.69 639.81 742.77Q639.41 741.84 638.68 741.18Q637.94 740.53 636.92 740.18Q635.9 739.82 634.71 739.82Q633.21 739.82 632.08 740.33Q630.95 740.85 630.18 741.73Q629.42 742.62 629.04 743.81Q628.65 745 628.65 746.36V746.72Q628.65 748.08 629.04 749.27Q629.43 750.46 630.2 751.35Q630.95 752.23 632.09 752.74Q633.22 753.25 634.73 753.25Q635.84 753.25 636.84 752.9Q637.84 752.55 638.59 751.92Q639.35 751.3 639.78 750.44Q640.22 749.58 640.2 748.57H637.06Q637.09 749.03 636.9 749.4Q636.72 749.77 636.38 750.03Q636.05 750.3 635.6 750.44Q635.16 750.58 634.67 750.58ZM652.34 736.89H649.02V740.06H646.06V742.51H649.02V748.39Q649.02 749.67 649.35 750.59Q649.69 751.5 650.31 752.09Q650.92 752.69 651.79 752.97Q652.65 753.25 653.72 753.25Q654.27 753.25 654.84 753.2Q655.41 753.14 655.93 753.05Q656.46 752.95 656.93 752.8Q657.39 752.65 657.74 752.45L657.42 750.16Q657.19 750.22 656.87 750.28Q656.55 750.34 656.2 750.39Q655.83 750.45 655.42 750.49Q655.02 750.52 654.64 750.52Q654.11 750.52 653.69 750.4Q653.26 750.28 652.97 750Q652.67 749.72 652.51 749.25Q652.34 748.78 652.34 748.07V742.51H657.18V740.06H652.34Z" fill="#2E2EC0" fill-opacity="1.00"/>
+        <polygon points="815.0,782.0 772.0,799.0 797.8,822.0" fill="#0B0B32" fill-opacity="0.24" filter="url(#dogEarAO)"/>
+      </g>
+      <path d="M819.2,778.0 Q797.0,785.0 775.0,792.0 Q787.4,807.0 799.8,822.0 Z" fill="url(#dogEarGrad)"/>
+      <path d="M819.2,778.0 Q809.4,800.0 799.8,822.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1.05" stroke-linecap="round"/>
+    </g>
+
+    <g id="tier2">
+      <g transform="translate(0, 11)">
+        <path d="M535.0,466.0 L665.0,466.0 L777.0,654.0 L460.8,654.0 L444.4,618.0 Z" fill="#0B0B32" fill-opacity="0.32" filter="url(#sheetBlurCrisp)"/>
+      </g>
+      <path d="M535.0,466.0 L665.0,466.0 L777.0,654.0 L460.8,654.0 L444.4,618.0 Z" fill="url(#paperSheet)"/>
+      <g clip-path="url(#clip_tier2)">
+        <g transform="translate(0, 10)">
+          <polygon points="597.0,334.0 603.0,334.0 689.4,466.0 677.5,496.0 491.0,496.0" fill="#0B0B32" fill-opacity="0.22" filter="url(#castOnPaperAO)"/>
+        </g>
+        <path d="M539.51 588.58Q538.71 588.58 538.19 588.26Q537.67 587.94 537.37 587.4Q537.06 586.87 536.94 586.17Q536.82 585.47 536.82 584.72V584.36Q536.82 583.62 536.94 582.93Q537.07 582.23 537.38 581.69Q537.68 581.15 538.19 580.83Q538.71 580.51 539.5 580.51Q540.03 580.51 540.49 580.69Q540.94 580.88 541.27 581.19Q541.59 581.5 541.76 581.93Q541.92 582.36 541.9 582.84H545.03Q545.06 581.69 544.65 580.77Q544.24 579.84 543.51 579.18Q542.77 578.53 541.76 578.18Q540.74 577.82 539.54 577.82Q538.05 577.82 536.92 578.33Q535.79 578.85 535.02 579.73Q534.26 580.62 533.87 581.81Q533.49 583 533.49 584.36V584.72Q533.49 586.08 533.88 587.27Q534.27 588.46 535.03 589.35Q535.79 590.23 536.92 590.74Q538.06 591.25 539.57 591.25Q540.68 591.25 541.68 590.9Q542.68 590.55 543.43 589.92Q544.18 589.3 544.62 588.44Q545.06 587.58 545.03 586.57H541.9Q541.92 587.03 541.74 587.4Q541.55 587.77 541.22 588.03Q540.88 588.3 540.44 588.44Q540 588.58 539.51 588.58ZM551.77 572.62V575.34H555.65V588.3H551.77V591.0H562.72V588.3H559.01V572.62ZM574.66 591.24Q576.54 591.24 577.92 590.51Q579.29 589.78 579.93 588.88L578.26 587.09Q577.69 587.83 576.77 588.2Q575.85 588.57 574.87 588.57Q574.17 588.57 573.59 588.36Q573 588.14 572.55 587.75Q572.1 587.36 571.84 586.89Q571.58 586.42 571.41 585.64V585.6H580.19V584.19Q580.19 582.77 579.79 581.59Q579.4 580.41 578.65 579.58Q577.88 578.74 576.79 578.28Q575.69 577.82 574.29 577.82Q572.94 577.82 571.79 578.31Q570.64 578.8 569.81 579.68Q568.97 580.57 568.5 581.79Q568.04 583.02 568.04 584.5V584.98Q568.04 586.29 568.51 587.43Q568.98 588.57 569.85 589.41Q570.73 590.26 571.95 590.75Q573.17 591.24 574.66 591.24ZM574.27 580.51Q574.9 580.51 575.39 580.71Q575.87 580.9 576.21 581.24Q576.54 581.59 576.73 582.05Q576.92 582.52 576.92 583.04V583.31H571.47Q571.59 582.67 571.83 582.16Q572.07 581.65 572.43 581.27Q572.77 580.9 573.24 580.71Q573.71 580.51 574.27 580.51ZM593.77 591.0H597.14V590.8Q596.89 590.31 596.76 589.62Q596.63 588.94 596.63 587.9V582.35Q596.63 581.23 596.21 580.37Q595.79 579.52 595.05 578.95Q594.31 578.39 593.3 578.1Q592.29 577.82 591.12 577.82Q589.81 577.82 588.8 578.15Q587.79 578.47 587.1 579.04Q586.39 579.6 586.03 580.34Q585.66 581.08 585.66 581.91H588.99Q588.99 581.56 589.09 581.27Q589.19 580.99 589.4 580.78Q589.64 580.56 590.03 580.43Q590.41 580.31 590.94 580.31Q591.53 580.31 591.98 580.45Q592.43 580.6 592.73 580.88Q593.02 581.14 593.16 581.51Q593.3 581.87 593.3 582.33V583.09H591.45Q590.01 583.09 588.91 583.35Q587.8 583.61 587.05 584.1Q586.21 584.64 585.79 585.47Q585.37 586.3 585.37 587.38Q585.37 588.21 585.71 588.92Q586.04 589.64 586.64 590.15Q587.24 590.67 588.07 590.95Q588.9 591.24 589.9 591.24Q590.51 591.24 591.03 591.13Q591.56 591.01 592 590.81Q592.43 590.62 592.79 590.35Q593.15 590.09 593.42 589.79Q593.48 590.14 593.57 590.45Q593.65 590.76 593.77 591.0ZM590.6 588.67Q590.13 588.67 589.78 588.55Q589.43 588.44 589.19 588.25Q588.95 588.05 588.82 587.75Q588.7 587.46 588.7 587.11Q588.7 586.67 588.87 586.29Q589.03 585.92 589.38 585.64Q589.73 585.38 590.28 585.23Q590.83 585.08 591.61 585.08H593.3V587.3Q593.16 587.55 592.91 587.8Q592.66 588.05 592.31 588.24Q591.96 588.43 591.53 588.55Q591.1 588.67 590.6 588.67ZM602.99 591.0H606.32V581.8Q606.49 581.54 606.7 581.32Q606.9 581.11 607.15 580.95Q607.46 580.74 607.86 580.63Q608.26 580.52 608.74 580.52Q609.32 580.52 609.77 580.63Q610.22 580.75 610.55 581.03Q610.87 581.32 611.04 581.82Q611.22 582.31 611.22 583.08V591.0H614.54V583.03Q614.54 581.62 614.21 580.63Q613.88 579.65 613.3 579.01Q612.7 578.39 611.89 578.1Q611.07 577.82 610.09 577.82Q609.33 577.82 608.65 578.03Q607.96 578.25 607.39 578.65Q607.05 578.89 606.76 579.19Q606.46 579.49 606.2 579.85L606 578.06H602.99ZM623.65 589.07Q623.65 590 624.27 590.62Q624.89 591.24 625.96 591.24Q627.01 591.24 627.64 590.62Q628.27 590.01 628.27 589.07Q628.27 588.14 627.65 587.51Q627.04 586.87 625.96 586.87Q624.87 586.87 624.26 587.51Q623.65 588.15 623.65 589.07ZM639.66 578.06H636.8V591.0H639.83V581.31Q639.89 581.15 639.96 581.02Q640.03 580.89 640.13 580.8Q640.26 580.66 640.43 580.59Q640.59 580.52 640.81 580.52Q641 580.52 641.17 580.57Q641.34 580.63 641.47 580.76Q641.59 580.89 641.66 581.13Q641.73 581.37 641.73 581.74V591.0H644.66V581.45Q644.66 581.31 644.66 581.23Q644.66 581.14 644.66 581.12Q644.72 580.99 644.81 580.89Q644.89 580.78 645 580.7Q645.13 580.62 645.28 580.57Q645.43 580.52 645.62 580.52Q645.8 580.52 645.97 580.57Q646.15 580.63 646.28 580.76Q646.41 580.9 646.49 581.14Q646.56 581.38 646.56 581.75V591.0H649.59V581.76Q649.59 580.69 649.38 579.94Q649.17 579.19 648.8 578.71Q648.42 578.25 647.91 578.03Q647.4 577.82 646.81 577.82Q646.35 577.82 645.95 577.94Q645.56 578.06 645.25 578.27Q645 578.44 644.79 578.67Q644.58 578.91 644.41 579.19Q644.3 578.89 644.15 578.66Q644 578.43 643.8 578.26Q643.54 578.03 643.18 577.92Q642.82 577.82 642.36 577.82Q641.43 577.82 640.78 578.3Q640.13 578.79 639.76 579.62ZM654.55 584.43V584.68Q654.55 586.1 654.89 587.3Q655.24 588.5 655.9 589.37Q656.54 590.25 657.48 590.74Q658.42 591.24 659.61 591.24Q660.7 591.24 661.52 590.82Q662.35 590.4 662.96 589.65L663.12 591.0H666.13V572.62H662.79V579.22Q662.19 578.55 661.42 578.18Q660.65 577.82 659.63 577.82Q658.42 577.82 657.48 578.3Q656.54 578.77 655.89 579.65Q655.23 580.52 654.89 581.74Q654.55 582.96 654.55 584.43ZM657.87 584.68V584.43Q657.87 583.62 658.02 582.91Q658.16 582.2 658.47 581.66Q658.78 581.13 659.28 580.83Q659.77 580.52 660.48 580.52Q661.33 580.52 661.89 580.89Q662.45 581.25 662.79 581.91V587.15Q662.45 587.79 661.89 588.16Q661.32 588.54 660.46 588.54Q659.75 588.54 659.26 588.24Q658.77 587.94 658.46 587.41Q658.15 586.9 658.01 586.2Q657.87 585.5 657.87 584.68Z" fill="#2E2EC0" fill-opacity="1.00"/>
+        <polygon points="447.0,621.0 478.0,636.0 458.8,654.0" fill="#0B0B32" fill-opacity="0.24" filter="url(#dogEarAO)"/>
+      </g>
+      <path d="M444.4,618.0 Q462.6,623.0 480.8,628.5 Q470.8,641.2 460.8,654.0 Z" fill="url(#dogEarGrad)"/>
+      <path d="M444.4,618.0 Q452.8,636.0 460.8,654.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1.05" stroke-linecap="round"/>
+    </g>
+
+    <g id="tier1">
+      <g transform="translate(0, 10)">
+        <path d="M597.0,334.0 Q600.0,329.8 603.0,334.0 L689.4,466.0 L677.5,496.0 L491.0,496.0 Z" fill="#0B0B32" fill-opacity="0.30" filter="url(#sheetBlurCrisp)"/>
+      </g>
+      <path d="M597.0,334.0 Q600.0,329.8 603.0,334.0 L689.4,466.0 L677.5,496.0 L491.0,496.0 Z" fill="url(#paperSheet)"/>
+      <g clip-path="url(#clip_tier1)">
+        <g id="t1LogoMark" transform="translate(554.75, 391.20) scale(0.3554)">
+          
+      <path fill="#2E2EC0" d="M86.0664 100.243H78.38C75.1962 100.243 72.6152 102.824 72.6152 106.008C72.6152 109.192 75.1962 111.773 78.38 111.773H86.0664C89.2502 111.773 91.8311 109.192 91.8311 106.008C91.8311 102.824 89.2502 100.243 86.0664 100.243Z"/>
+      <path fill="#2E2EC0" d="M66.8518 106.008C66.8518 102.824 64.2708 100.243 61.087 100.243C57.9032 100.243 55.3223 102.824 55.3223 106.008C55.3223 109.192 57.9032 111.773 61.087 111.773C64.2708 111.773 66.8518 109.192 66.8518 106.008Z"/>
+      <path fill="#2E2EC0" d="M53.4012 130.028H51.4796C48.2958 130.028 45.7148 132.609 45.7148 135.793C45.7148 138.977 48.2958 141.558 51.4796 141.558H53.4012C56.585 141.558 59.1659 138.977 59.1659 135.793C59.1659 132.609 56.585 130.028 53.4012 130.028Z"/>
+      <path fill="#2E2EC0" d="M87.0301 130.028H71.6573C68.4736 130.028 65.8926 132.609 65.8926 135.793C65.8926 138.977 68.4736 141.558 71.6573 141.558H87.0301C90.2139 141.558 92.7949 138.977 92.7949 135.793C92.7949 132.609 90.2139 130.028 87.0301 130.028Z"/>
+      <path fill="#2E2EC0" d="M86.0664 159.812H78.38C75.1962 159.812 72.6152 162.392 72.6152 165.576C72.6152 168.76 75.1962 171.341 78.38 171.341H86.0664C89.2502 171.341 91.8311 168.76 91.8311 165.576C91.8311 162.392 89.2502 159.812 86.0664 159.812Z"/>
+      <path fill="#2E2EC0" d="M63.969 165.576C63.969 162.392 61.388 159.812 58.2042 159.812C55.0204 159.812 52.4395 162.392 52.4395 165.576C52.4395 168.76 55.0204 171.341 58.2042 171.341C61.388 171.341 63.969 168.76 63.969 165.576Z"/>
+      <path fill="#2E2EC0" d="M156.995 56.0469C159.886 56.047 162.671 57.1333 164.799 59.0899L199.559 91.0527C201.933 93.236 203.284 96.3145 203.284 99.5401V124.263C203.284 144.427 186.938 160.773 166.774 160.773H151.401C145.565 160.773 140.833 165.505 140.833 171.341V182.872C140.833 188.708 136.1 193.44 130.264 193.44H101.44C96.6648 193.44 92.793 189.568 92.793 184.792V175.185C92.793 174.124 93.6534 173.263 94.7146 173.263H112.009C116.254 173.263 119.695 169.822 119.695 165.577C119.695 161.332 116.254 157.89 112.009 157.89H94.7146C93.6534 157.89 92.793 157.03 92.793 155.969V145.401C92.793 144.339 93.6534 143.479 94.7146 143.479H134.107C138.352 143.479 141.794 140.037 141.794 135.792C141.794 131.547 138.352 128.106 134.107 128.106H94.7146C93.6534 128.106 92.793 127.246 92.793 126.184V115.615C92.793 114.554 93.6534 113.694 94.7146 113.694H112.009C116.254 113.694 119.695 110.252 119.695 106.007C119.695 101.762 116.254 98.3213 112.009 98.3213H94.7146C93.6534 98.3213 92.793 97.461 92.793 96.3997V62.7725C92.793 59.058 95.8042 56.0469 99.5186 56.0469H156.995Z"/>
+      <path fill="#1E1E8E" d="M156.996 56.0469C159.887 56.047 162.672 57.1333 164.8 59.0899L199.56 91.0527C201.934 93.236 203.285 96.3145 203.285 99.5401H163.412C159.87 99.5401 156.996 96.6665 156.996 93.1245V56.0469Z"/>
+        </g>
+        <polygon points="686.0,467.0 649.0,482.5 674.0,496.0" fill="#0B0B32" fill-opacity="0.24" filter="url(#dogEarAO)"/>
+      </g>
+      <path d="M689.4,466.0 Q670.5,470.5 652.0,475.8 Q664.8,486.0 677.5,496.0 Z" fill="url(#dogEarGrad)"/>
+      <path d="M689.4,466.0 Q683.4,481.0 677.5,496.0" fill="none" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1.05" stroke-linecap="round"/>
+    </g>
+
+    <!-- Layer 2: Jewel-Faceted 4-Point North Star -->
+    <g id="northStar">
+      <circle cx="600" cy="244" r="92" fill="url(#starAura)"/>
+      <g stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="0.9" stroke-linecap="round">
+        <line x1="566" y1="210" x2="634" y2="278"/>
+        <line x1="634" y1="210" x2="566" y2="278"/>
+      </g>
+      <g>
+        <path d="M600,244 L600,182 Q610,232 652,244 Z" fill="#FFFFFF"/>
+        <path d="M600,244 L548,244 Q590,232 600,182 Z" fill="#EEF0FF"/>
+        <path d="M600,244 L652,244 Q610,256 600,306 Z" fill="#D5D2F8"/>
+        <path d="M600,244 L600,306 Q590,256 548,244 Z" fill="#B6B2EA"/>
+        <line x1="600" y1="182" x2="600" y2="306" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1.05"/>
+        <line x1="548" y1="244" x2="652" y2="244" stroke="#FFFFFF" stroke-opacity="0.78" stroke-width="0.9"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- LEFT: Signature Headline Lockup (100% outlined pure path glyphs — zero live text) -->
+  <g id="bannerHeadlineBlock" transform="translate(0, 42)">
+    <!-- "Celebrating" (British State outlined with GPOS kern; solid gold backing locks exact weight everywhere) -->
+    <g id="headlineCelebrating">
+      <path d="M158.38 37.3Q158.91 38.69 158.12 40.3Q157.33 41.9 155.5 43.2Q154.98 43.54 154.64 43.06Q154.3 42.53 154.78 42.19Q156.22 41.14 156.92 39.91Q157.62 38.69 157.23 37.73Q156.8 36.53 154.95 36.05Q153.1 35.57 150.22 35.81Q147.73 36.05 145.26 37.2Q142.78 38.35 140.55 40.1Q138.32 41.86 136.4 44.02Q134.48 46.18 133.04 48.48Q131.84 50.45 131.12 52.66Q130.4 54.86 130.18 57.07Q129.97 59.28 130.23 61.39Q130.5 63.5 131.22 65.33Q132.18 67.82 134.1 69.02Q136.02 70.22 138.61 70.22Q140.34 70.22 142.21 69.7Q144.08 69.17 145.93 68.18Q147.78 67.2 149.55 65.81Q151.33 64.42 152.91 62.64Q153.1 62.45 153.34 62.42Q153.58 62.4 153.78 62.59Q154.02 62.78 153.94 63.02Q153.87 63.26 153.73 63.46Q152.1 65.33 150.2 66.82Q148.3 68.3 146.36 69.34Q144.42 70.37 142.45 70.92Q140.48 71.47 138.61 71.47Q135.63 71.47 133.4 70.08Q131.17 68.69 130.06 65.81Q129.3 63.84 128.96 61.63Q128.62 59.42 128.82 57.12Q129.01 54.82 129.7 52.54Q130.4 50.26 131.7 48.14Q133.18 45.74 135.08 43.44Q136.98 41.14 139.28 39.29Q141.58 37.44 144.27 36.17Q146.96 34.9 150.08 34.56Q152.38 34.32 153.92 34.54Q155.46 34.75 156.39 35.21Q157.33 35.66 157.78 36.24Q158.24 36.82 158.38 37.3ZM162.58 69.02Q157.15 72.0 154.18 72.0Q152.78 72.0 151.87 71.38Q150.34 70.22 150.77 67.78Q151.1 65.95 152.21 64.2Q153.31 62.45 154.9 61.1Q156.48 59.76 158.4 58.94Q160.32 58.13 162.19 58.13Q164.59 58.13 165.79 59.33Q166.61 60.24 166.18 61.34Q165.55 63.07 162.12 64.44Q158.69 65.81 152.93 66.62Q152.59 66.62 152.5 66.53Q152.3 66.91 152.21 67.27Q152.11 67.63 152.02 68.02Q151.92 68.59 151.99 69.29Q152.06 69.98 152.64 70.37Q152.83 70.46 153.19 70.61Q153.55 70.75 154.18 70.75Q155.18 70.75 157.06 70.18Q158.93 69.6 161.95 67.92Q163.97 66.82 165.29 66.0Q166.61 65.18 167.4 64.63Q168.19 64.08 168.5 63.82Q168.82 63.55 168.82 63.55Q169.01 63.36 169.25 63.38Q169.49 63.41 169.68 63.6Q170.11 64.03 169.68 64.46Q169.68 64.46 169.34 64.75Q169.01 65.04 168.19 65.59Q167.38 66.14 166.03 67.01Q164.69 67.87 162.58 69.02ZM164.83 60.19Q164.54 59.86 163.85 59.64Q163.15 59.42 162.19 59.42Q160.75 59.42 159.41 59.9Q158.06 60.38 156.89 61.18Q155.71 61.97 154.75 63.05Q153.79 64.13 153.07 65.33Q156.1 64.9 158.28 64.34Q160.46 63.79 161.9 63.19Q163.34 62.59 164.09 62.02Q164.83 61.44 165.02 60.96Q165.17 60.53 164.83 60.19ZM193.17 27.22Q193.31 27.41 193.43 27.74Q193.55 28.08 193.43 28.82Q193.31 29.57 192.78 30.84Q192.26 32.11 191.06 34.15Q189.86 36.19 187.89 39.14Q185.92 42.1 182.9 46.18Q180.69 49.15 178.53 51.94Q176.37 54.72 174.64 56.9Q172.91 59.09 171.83 60.41Q170.75 61.73 170.75 61.78Q170.66 61.87 170.66 61.87Q169.84 64.32 169.14 66.72Q168.45 69.12 167.87 71.52Q167.68 72.0 167.1 72.0Q166.53 71.86 166.62 71.23Q167.63 67.34 169.05 62.81Q170.46 58.27 172.22 53.71Q173.97 49.15 176.06 44.76Q178.14 40.37 180.42 36.77Q182.7 33.17 185.15 30.58Q187.6 27.98 190.14 27.02Q190.38 26.93 190.84 26.78Q191.3 26.64 191.82 26.64Q192.74 26.64 193.17 27.22ZM181.89 45.41Q184.62 41.66 186.47 38.95Q188.32 36.24 189.47 34.34Q190.62 32.45 191.2 31.22Q191.78 30.0 192.02 29.3Q192.26 28.61 192.23 28.32Q192.21 28.03 192.16 27.94Q191.73 27.94 191.39 27.96Q191.06 27.98 190.62 28.18Q188.13 29.14 185.58 31.97Q183.04 34.8 180.62 38.9Q178.19 43.01 175.94 48.05Q173.68 53.09 171.76 58.51Q172.62 57.41 173.78 55.97Q174.93 54.53 176.27 52.82Q177.62 51.12 179.03 49.22Q180.45 47.33 181.89 45.41ZM185.12 69.02Q179.7 72.0 176.72 72.0Q175.33 72.0 174.42 71.38Q172.88 70.22 173.31 67.78Q173.65 65.95 174.75 64.2Q175.86 62.45 177.44 61.1Q179.02 59.76 180.94 58.94Q182.86 58.13 184.74 58.13Q187.14 58.13 188.34 59.33Q189.15 60.24 188.72 61.34Q188.1 63.07 184.66 64.44Q181.23 65.81 175.47 66.62Q175.14 66.62 175.04 66.53Q174.85 66.91 174.75 67.27Q174.66 67.63 174.56 68.02Q174.46 68.59 174.54 69.29Q174.61 69.98 175.18 70.37Q175.38 70.46 175.74 70.61Q176.1 70.75 176.72 70.75Q177.73 70.75 179.6 70.18Q181.47 69.6 184.5 67.92Q186.51 66.82 187.83 66.0Q189.15 65.18 189.94 64.63Q190.74 64.08 191.05 63.82Q191.36 63.55 191.36 63.55Q191.55 63.36 191.79 63.38Q192.03 63.41 192.22 63.6Q192.66 64.03 192.22 64.46Q192.22 64.46 191.89 64.75Q191.55 65.04 190.74 65.59Q189.92 66.14 188.58 67.01Q187.23 67.87 185.12 69.02ZM187.38 60.19Q187.09 59.86 186.39 59.64Q185.7 59.42 184.74 59.42Q183.3 59.42 181.95 59.9Q180.61 60.38 179.43 61.18Q178.26 61.97 177.3 63.05Q176.34 64.13 175.62 65.33Q178.64 64.9 180.82 64.34Q183.01 63.79 184.45 63.19Q185.89 62.59 186.63 62.02Q187.38 61.44 187.57 60.96Q187.71 60.53 187.38 60.19ZM189.89 71.81Q189.84 72.0 189.7 72.34Q189.55 72.67 189.38 73.03Q189.22 73.39 189.05 73.66Q188.88 73.92 188.74 73.92H188.59Q188.06 73.82 188.06 73.3Q188.06 73.06 188.71 70.99Q189.36 68.93 190.54 65.78Q191.71 62.64 193.34 58.73Q194.98 54.82 196.85 50.88Q206.93 29.9 215.81 27.65Q216.05 27.55 216.5 27.46Q216.96 27.36 217.49 27.36Q218.06 27.36 218.57 27.55Q219.07 27.74 219.36 28.27Q219.5 28.46 219.6 28.85Q219.7 29.23 219.53 29.95Q219.36 30.67 218.74 31.9Q218.11 33.12 216.79 34.99Q215.47 36.86 213.31 39.5Q211.15 42.14 207.84 45.74Q205.44 48.34 203.02 50.86Q200.59 53.38 198.65 55.32Q196.7 57.26 195.48 58.49Q194.26 59.71 194.21 59.71Q193.82 60.67 193.54 61.44Q193.25 62.21 192.91 63.02Q194.26 61.25 195.58 60.22Q196.9 59.18 198.1 58.68Q199.3 58.18 200.28 58.08Q201.26 57.98 201.94 58.03Q203.76 58.18 205.1 59.11Q206.45 60.05 206.69 61.3Q206.88 62.4 206.35 63.65Q205.82 64.9 204.86 66.05Q205.54 65.9 206.47 65.64Q207.41 65.38 208.39 65.04Q209.38 64.7 210.26 64.32Q211.15 63.94 211.73 63.5Q212.26 63.07 212.59 63.6Q212.78 63.84 212.74 64.08Q212.69 64.32 212.5 64.46Q210.82 65.71 208.49 66.46Q206.16 67.2 203.09 67.82Q202.08 68.64 200.66 69.43Q199.25 70.22 197.69 70.85Q196.13 71.47 194.59 71.86Q193.06 72.24 191.76 72.24Q190.61 72.24 189.89 71.81ZM218.3 28.9Q218.16 28.66 217.54 28.66Q215.23 28.66 212.93 30.24Q210.62 31.82 208.44 34.37Q206.26 36.91 204.24 40.06Q202.22 43.2 200.54 46.32Q198.86 49.44 197.57 52.2Q196.27 54.96 195.5 56.74Q198.62 53.66 201.6 50.57Q204.58 47.47 207.22 44.57Q209.86 41.66 212.04 39.07Q214.22 36.48 215.71 34.39Q217.2 32.3 217.9 30.89Q218.59 29.47 218.3 28.9ZM201.84 59.28Q201.74 59.28 201.6 59.26Q201.46 59.23 201.36 59.23Q200.54 59.23 199.37 59.54Q198.19 59.86 196.85 60.79Q195.5 61.73 194.09 63.5Q192.67 65.28 191.33 68.26Q192.24 67.97 193.44 67.8Q194.64 67.63 196.08 67.49Q197.62 67.3 199.32 67.1Q201.02 66.91 202.7 66.53Q203.86 65.57 204.79 64.27Q205.73 62.98 205.44 61.49Q205.34 60.86 204.38 60.12Q203.42 59.38 201.84 59.28ZM190.56 69.98 190.42 70.42Q190.42 70.61 190.56 70.7Q190.94 70.94 191.76 70.94Q192.48 70.94 193.44 70.78Q194.4 70.61 195.5 70.27Q196.61 69.94 197.81 69.43Q199.01 68.93 200.16 68.26Q199.1 68.4 198.12 68.52Q197.14 68.64 196.22 68.74Q194.3 68.98 192.7 69.22Q191.09 69.46 190.56 69.98ZM226.24 63.74Q226.38 63.98 226.26 64.25Q226.14 64.51 225.9 64.61Q225.57 64.8 224.99 65.16Q224.42 65.52 223.77 65.81Q223.12 66.1 222.54 66.22Q221.97 66.34 221.63 66.14Q221.06 65.76 220.89 64.54Q220.72 63.31 220.65 61.99Q220.58 60.67 220.41 59.64Q220.24 58.61 219.71 58.61Q218.8 58.61 217.62 59.88Q216.45 61.15 215.15 63.1Q213.86 65.04 212.51 67.34Q211.17 69.65 209.87 71.66Q209.68 72.0 209.3 72.0Q209.2 72.0 209.01 71.9Q208.53 71.66 208.77 71.09Q208.77 71.04 209.1 70.25Q209.44 69.46 209.9 68.18Q210.35 66.91 210.9 65.35Q211.46 63.79 211.94 62.26Q212.42 60.72 212.73 59.4Q213.04 58.08 213.04 57.31Q213.04 56.69 213.66 56.69Q214.29 56.69 214.29 57.31Q214.29 57.84 214.12 58.87Q213.95 59.9 213.66 61.08Q213.38 62.26 213.02 63.46Q212.66 64.66 212.32 65.57Q213.09 64.13 214.07 62.66Q215.06 61.2 216.09 60.02Q217.12 58.85 218.1 58.08Q219.09 57.31 219.9 57.31Q220.91 57.26 221.3 58.08Q221.68 58.9 221.78 60.1Q221.87 61.3 221.9 62.57Q221.92 63.84 222.26 64.75Q222.35 64.9 222.76 64.75Q223.17 64.61 223.7 64.37Q224.22 64.13 224.7 63.86Q225.18 63.6 225.38 63.5Q225.62 63.41 225.88 63.46Q226.14 63.5 226.24 63.74ZM228.18 72.0Q226.93 72.0 225.97 71.18Q225.25 70.56 224.94 69.55Q224.62 68.54 224.77 67.25Q224.91 65.95 225.61 64.42Q226.3 62.88 227.65 61.25Q229.76 58.75 231.54 57.74Q233.31 56.74 234.66 56.74Q235.62 56.74 236.34 57.17Q237.44 57.84 237.75 59.11Q238.06 60.38 237.49 61.87Q237.39 62.11 237.15 62.23Q236.91 62.35 236.67 62.26Q236.1 62.02 236.34 61.44Q236.72 60.38 236.55 59.52Q236.38 58.66 235.71 58.27Q235.28 57.98 234.61 57.98Q233.55 57.98 232.02 58.87Q230.48 59.76 228.61 62.06Q226.35 64.85 226.06 67.08Q225.78 69.31 226.83 70.27Q227.41 70.75 228.18 70.75Q229.33 70.75 230.55 69.91Q231.78 69.07 232.93 67.9Q234.08 66.72 235.02 65.45Q235.95 64.18 236.53 63.26L237.01 62.59Q237.25 62.21 237.51 62.14Q237.78 62.06 237.92 62.16Q238.4 62.35 238.4 62.93Q238.4 63.5 238.26 65.04Q237.82 69.94 238.21 70.32Q238.3 70.46 238.81 70.27Q239.31 70.08 240.03 69.6Q240.75 69.12 241.59 68.45Q242.43 67.78 243.15 67.01Q244.74 65.33 245.34 64.46Q245.94 63.6 245.98 63.6Q246.32 63.07 246.85 63.5Q247.38 63.84 246.94 64.37Q246.94 64.42 246.34 65.28Q245.74 66.14 244.11 67.82Q243.34 68.69 242.43 69.43Q241.52 70.18 240.66 70.7Q239.79 71.23 239.02 71.47Q238.26 71.71 237.73 71.52Q236.77 71.18 236.74 69.34Q236.72 67.49 236.96 64.9Q236.29 65.9 235.3 67.13Q234.32 68.35 233.17 69.43Q232.02 70.51 230.74 71.26Q229.47 72.0 228.18 72.0ZM262.7 47.38Q262.94 47.47 263.06 47.71Q263.18 47.95 263.09 48.19Q262.94 48.62 262.13 49.08Q261.31 49.54 260.02 49.97Q258.72 50.4 257.04 50.83Q255.36 51.26 253.54 51.7Q251.42 55.82 249.41 60.07Q247.39 64.32 245.62 68.3Q243.84 72.29 242.35 75.77Q240.86 79.25 239.78 81.84Q238.7 84.43 238.08 85.99Q237.46 87.55 237.46 87.6Q237.26 88.03 236.88 88.03Q236.78 88.03 236.74 88.01Q236.69 87.98 236.64 87.98Q236.4 87.89 236.3 87.65Q236.21 87.41 236.3 87.17Q236.4 86.88 237.05 85.25Q237.7 83.62 238.75 81.05Q239.81 78.48 241.25 75.14Q242.69 71.81 244.37 68.02Q246.05 64.22 247.97 60.14Q249.89 56.06 251.9 52.08Q249.74 52.51 247.68 52.9Q245.62 53.28 243.84 53.62Q243.6 53.62 243.38 53.5Q243.17 53.38 243.12 53.09Q243.02 52.46 243.65 52.37Q245.95 51.98 248.23 51.53Q250.51 51.07 252.67 50.59Q252.77 50.35 252.91 50.11Q253.06 49.87 253.2 49.63Q253.2 49.54 253.25 49.54Q255.12 45.98 256.99 42.67Q258.86 39.36 260.71 36.55Q262.56 33.74 264.34 31.58Q266.11 29.42 267.74 28.13Q269.42 26.78 270.53 26.04Q271.63 25.3 272.35 24.96Q273.07 24.62 273.48 24.6Q273.89 24.58 274.18 24.72Q274.75 25.01 274.75 25.73Q274.8 26.64 273.72 28.54Q272.64 30.43 270.89 32.86Q269.14 35.28 266.9 37.94Q264.67 40.61 262.42 43.03Q260.16 45.46 258.05 47.38Q255.94 49.3 254.4 50.21Q257.47 49.49 259.56 48.84Q261.65 48.19 261.94 47.76Q262.08 47.18 262.7 47.38ZM268.51 29.09Q267.07 30.24 265.51 32.14Q263.95 34.03 262.3 36.48Q260.64 38.93 258.91 41.86Q257.18 44.78 255.5 47.95Q257.23 46.61 259.22 44.62Q261.22 42.62 263.23 40.37Q265.25 38.11 267.1 35.81Q268.94 33.5 270.36 31.49Q271.78 29.47 272.66 27.98Q273.55 26.5 273.55 25.87Q273.41 25.87 273.07 26.02Q272.74 26.16 272.16 26.5Q271.58 26.83 270.7 27.46Q269.81 28.08 268.51 29.09ZM260.75 55.63Q260.51 55.54 260.44 55.3Q260.37 55.06 260.46 54.82L261.09 53.57Q261.18 53.33 261.42 53.26Q261.66 53.18 261.9 53.28Q262.14 53.38 262.22 53.62Q262.29 53.86 262.19 54.1L261.57 55.34Q261.42 55.68 261.04 55.68Q260.85 55.68 260.75 55.63ZM264.54 63.5Q264.78 63.6 264.78 63.82Q264.78 64.03 264.64 64.27Q264.59 64.32 264.16 64.75Q263.73 65.18 262.65 66.05Q261.57 66.91 259.74 68.21Q257.92 69.5 255.09 71.23Q254.66 71.52 254.15 71.76Q253.65 72.0 253.22 72.0Q252.74 72.0 252.45 71.66Q251.92 71.14 252.38 69.62Q252.83 68.11 253.86 66.07Q254.9 64.03 256.36 61.7Q257.82 59.38 259.26 57.22Q259.6 56.74 260.13 57.07Q260.61 57.41 260.27 57.94Q258.98 59.86 257.73 61.92Q256.48 63.98 255.5 65.76Q254.51 67.54 253.91 68.86Q253.31 70.18 253.36 70.7Q253.65 70.7 254.42 70.18Q259.5 66.86 261.62 65.3Q263.73 63.74 263.73 63.7Q263.92 63.55 264.04 63.43Q264.16 63.31 264.54 63.5ZM285.34 62.16Q285.54 62.35 285.49 62.59Q285.44 62.83 285.25 63.02Q283.71 64.56 282.42 65.76Q281.12 66.96 279.99 67.87Q278.86 68.78 277.83 69.46Q276.8 70.13 275.79 70.66Q275.36 70.9 275.1 70.8Q274.83 70.7 274.69 70.61Q274.16 70.22 274.3 69.12Q274.45 68.02 274.98 65.81Q275.17 64.99 275.41 63.96Q275.65 62.93 275.79 61.97Q275.94 61.01 275.91 60.26Q275.89 59.52 275.6 59.28Q275.36 59.04 274.5 59.42Q273.44 59.9 272.41 60.86Q271.38 61.82 270.37 63.05Q269.36 64.27 268.45 65.59Q267.54 66.91 266.72 68.06Q265.47 69.89 264.78 70.8Q264.08 71.71 263.5 71.95Q263.41 71.95 263.34 71.98Q263.26 72.0 263.17 72.0Q262.93 72.0 262.64 71.81Q262.4 71.57 262.35 71.11Q262.3 70.66 262.47 69.77Q262.64 68.88 263.05 67.44Q263.46 66.0 264.08 63.84Q264.75 61.68 265.33 59.64Q265.9 57.6 266.14 56.26Q266.24 55.63 266.82 55.73Q267.49 55.82 267.39 56.45Q267.15 57.84 266.55 59.93Q265.95 62.02 265.28 64.22Q264.8 65.76 264.32 67.46Q263.84 69.17 263.65 70.22Q264.03 69.7 264.58 68.9Q265.14 68.11 265.66 67.34Q266.48 66.1 267.46 64.73Q268.45 63.36 269.5 62.11Q270.56 60.86 271.71 59.83Q272.86 58.8 274.02 58.27Q274.69 57.94 275.31 57.94Q275.94 57.94 276.42 58.32Q277.38 59.14 277.14 61.15Q276.9 63.17 276.22 66.1Q275.98 66.91 275.79 67.87Q275.6 68.83 275.55 69.36Q276.37 68.93 277.23 68.38Q278.1 67.82 279.15 66.98Q280.21 66.14 281.5 64.97Q282.8 63.79 284.43 62.16Q284.62 61.97 284.89 61.97Q285.15 61.97 285.34 62.16ZM278.02 94.32Q276.91 94.32 276.17 93.84Q275.42 93.36 274.85 92.45Q273.02 89.57 274.42 86.3Q275.23 84.38 277.1 82.51Q278.98 80.64 281.52 78.98Q284.06 77.33 287.09 75.94Q290.11 74.54 293.23 73.54Q294.05 72.05 294.77 70.7Q295.49 69.36 296.16 68.16Q296.4 67.78 296.59 67.37Q296.78 66.96 296.98 66.58Q296.06 67.49 294.98 68.3Q293.9 69.12 292.7 69.77Q291.5 70.42 290.23 70.8Q288.96 71.18 287.62 71.18Q286.22 71.18 285.05 70.68Q283.87 70.18 283.2 69.22Q282.72 68.5 282.58 67.51Q282.43 66.53 282.84 65.33Q283.25 64.13 284.23 62.74Q285.22 61.34 287.04 59.86Q289.06 58.18 290.76 57.5Q292.46 56.83 293.86 56.83Q294.96 56.83 295.82 57.19Q296.69 57.55 297.31 58.08Q298.32 58.99 298.68 60.26Q299.04 61.54 298.75 62.88Q299.09 62.5 299.35 62.16Q299.62 61.82 299.86 61.54Q300.43 60.62 300.74 60.12Q301.06 59.62 301.27 59.4Q301.49 59.18 301.61 59.18Q301.73 59.18 301.87 59.18Q302.3 59.28 302.4 59.71Q302.45 59.95 302.02 60.67Q301.58 61.39 300.82 62.4Q300.67 62.64 300.53 62.88Q300.38 63.12 300.19 63.36Q299.66 64.27 298.92 65.66Q298.18 67.06 297.26 68.74Q296.69 69.84 296.11 70.9Q295.54 71.95 294.96 73.01Q295.39 72.86 295.68 72.77Q295.97 72.67 296.21 72.58Q296.45 72.48 296.71 72.41Q296.98 72.34 297.41 72.24Q298.03 72.14 298.18 72.77Q298.27 73.34 297.7 73.49Q297.12 73.58 296.71 73.7Q296.3 73.82 295.92 73.94Q295.54 74.06 295.1 74.23Q294.67 74.4 294.1 74.59Q291.89 78.58 289.73 82.13Q287.57 85.68 285.5 88.37Q283.44 91.06 281.54 92.66Q279.65 94.27 278.02 94.32ZM296.45 59.04Q295.97 58.61 295.32 58.34Q294.67 58.08 293.81 58.08Q292.66 58.08 291.14 58.7Q289.63 59.33 287.86 60.82Q286.27 62.11 285.38 63.29Q284.5 64.46 284.11 65.45Q283.73 66.43 283.8 67.22Q283.87 68.02 284.26 68.54Q284.69 69.22 285.58 69.6Q286.46 69.98 287.62 69.98Q288.96 69.98 290.23 69.53Q291.5 69.07 292.7 68.33Q293.9 67.58 294.98 66.67Q296.06 65.76 296.98 64.9Q296.64 64.46 296.93 64.13Q297.74 62.83 297.62 61.39Q297.5 59.95 296.45 59.04ZM277.97 93.07Q279.41 93.02 281.16 91.39Q282.91 89.76 284.83 87.19Q286.75 84.62 288.7 81.46Q290.64 78.29 292.37 75.17Q289.54 76.18 286.82 77.47Q284.11 78.77 281.86 80.28Q279.6 81.79 277.94 83.45Q276.29 85.1 275.57 86.83Q274.42 89.42 275.9 91.78Q276.77 93.12 277.97 93.07Z" fill="#F8D984" stroke="#F8D984" stroke-width="0.46" stroke-linejoin="round"/>
+      <path d="M158.38 37.3Q158.91 38.69 158.12 40.3Q157.33 41.9 155.5 43.2Q154.98 43.54 154.64 43.06Q154.3 42.53 154.78 42.19Q156.22 41.14 156.92 39.91Q157.62 38.69 157.23 37.73Q156.8 36.53 154.95 36.05Q153.1 35.57 150.22 35.81Q147.73 36.05 145.26 37.2Q142.78 38.35 140.55 40.1Q138.32 41.86 136.4 44.02Q134.48 46.18 133.04 48.48Q131.84 50.45 131.12 52.66Q130.4 54.86 130.18 57.07Q129.97 59.28 130.23 61.39Q130.5 63.5 131.22 65.33Q132.18 67.82 134.1 69.02Q136.02 70.22 138.61 70.22Q140.34 70.22 142.21 69.7Q144.08 69.17 145.93 68.18Q147.78 67.2 149.55 65.81Q151.33 64.42 152.91 62.64Q153.1 62.45 153.34 62.42Q153.58 62.4 153.78 62.59Q154.02 62.78 153.94 63.02Q153.87 63.26 153.73 63.46Q152.1 65.33 150.2 66.82Q148.3 68.3 146.36 69.34Q144.42 70.37 142.45 70.92Q140.48 71.47 138.61 71.47Q135.63 71.47 133.4 70.08Q131.17 68.69 130.06 65.81Q129.3 63.84 128.96 61.63Q128.62 59.42 128.82 57.12Q129.01 54.82 129.7 52.54Q130.4 50.26 131.7 48.14Q133.18 45.74 135.08 43.44Q136.98 41.14 139.28 39.29Q141.58 37.44 144.27 36.17Q146.96 34.9 150.08 34.56Q152.38 34.32 153.92 34.54Q155.46 34.75 156.39 35.21Q157.33 35.66 157.78 36.24Q158.24 36.82 158.38 37.3ZM162.58 69.02Q157.15 72.0 154.18 72.0Q152.78 72.0 151.87 71.38Q150.34 70.22 150.77 67.78Q151.1 65.95 152.21 64.2Q153.31 62.45 154.9 61.1Q156.48 59.76 158.4 58.94Q160.32 58.13 162.19 58.13Q164.59 58.13 165.79 59.33Q166.61 60.24 166.18 61.34Q165.55 63.07 162.12 64.44Q158.69 65.81 152.93 66.62Q152.59 66.62 152.5 66.53Q152.3 66.91 152.21 67.27Q152.11 67.63 152.02 68.02Q151.92 68.59 151.99 69.29Q152.06 69.98 152.64 70.37Q152.83 70.46 153.19 70.61Q153.55 70.75 154.18 70.75Q155.18 70.75 157.06 70.18Q158.93 69.6 161.95 67.92Q163.97 66.82 165.29 66.0Q166.61 65.18 167.4 64.63Q168.19 64.08 168.5 63.82Q168.82 63.55 168.82 63.55Q169.01 63.36 169.25 63.38Q169.49 63.41 169.68 63.6Q170.11 64.03 169.68 64.46Q169.68 64.46 169.34 64.75Q169.01 65.04 168.19 65.59Q167.38 66.14 166.03 67.01Q164.69 67.87 162.58 69.02ZM164.83 60.19Q164.54 59.86 163.85 59.64Q163.15 59.42 162.19 59.42Q160.75 59.42 159.41 59.9Q158.06 60.38 156.89 61.18Q155.71 61.97 154.75 63.05Q153.79 64.13 153.07 65.33Q156.1 64.9 158.28 64.34Q160.46 63.79 161.9 63.19Q163.34 62.59 164.09 62.02Q164.83 61.44 165.02 60.96Q165.17 60.53 164.83 60.19ZM193.17 27.22Q193.31 27.41 193.43 27.74Q193.55 28.08 193.43 28.82Q193.31 29.57 192.78 30.84Q192.26 32.11 191.06 34.15Q189.86 36.19 187.89 39.14Q185.92 42.1 182.9 46.18Q180.69 49.15 178.53 51.94Q176.37 54.72 174.64 56.9Q172.91 59.09 171.83 60.41Q170.75 61.73 170.75 61.78Q170.66 61.87 170.66 61.87Q169.84 64.32 169.14 66.72Q168.45 69.12 167.87 71.52Q167.68 72.0 167.1 72.0Q166.53 71.86 166.62 71.23Q167.63 67.34 169.05 62.81Q170.46 58.27 172.22 53.71Q173.97 49.15 176.06 44.76Q178.14 40.37 180.42 36.77Q182.7 33.17 185.15 30.58Q187.6 27.98 190.14 27.02Q190.38 26.93 190.84 26.78Q191.3 26.64 191.82 26.64Q192.74 26.64 193.17 27.22ZM181.89 45.41Q184.62 41.66 186.47 38.95Q188.32 36.24 189.47 34.34Q190.62 32.45 191.2 31.22Q191.78 30.0 192.02 29.3Q192.26 28.61 192.23 28.32Q192.21 28.03 192.16 27.94Q191.73 27.94 191.39 27.96Q191.06 27.98 190.62 28.18Q188.13 29.14 185.58 31.97Q183.04 34.8 180.62 38.9Q178.19 43.01 175.94 48.05Q173.68 53.09 171.76 58.51Q172.62 57.41 173.78 55.97Q174.93 54.53 176.27 52.82Q177.62 51.12 179.03 49.22Q180.45 47.33 181.89 45.41ZM185.12 69.02Q179.7 72.0 176.72 72.0Q175.33 72.0 174.42 71.38Q172.88 70.22 173.31 67.78Q173.65 65.95 174.75 64.2Q175.86 62.45 177.44 61.1Q179.02 59.76 180.94 58.94Q182.86 58.13 184.74 58.13Q187.14 58.13 188.34 59.33Q189.15 60.24 188.72 61.34Q188.1 63.07 184.66 64.44Q181.23 65.81 175.47 66.62Q175.14 66.62 175.04 66.53Q174.85 66.91 174.75 67.27Q174.66 67.63 174.56 68.02Q174.46 68.59 174.54 69.29Q174.61 69.98 175.18 70.37Q175.38 70.46 175.74 70.61Q176.1 70.75 176.72 70.75Q177.73 70.75 179.6 70.18Q181.47 69.6 184.5 67.92Q186.51 66.82 187.83 66.0Q189.15 65.18 189.94 64.63Q190.74 64.08 191.05 63.82Q191.36 63.55 191.36 63.55Q191.55 63.36 191.79 63.38Q192.03 63.41 192.22 63.6Q192.66 64.03 192.22 64.46Q192.22 64.46 191.89 64.75Q191.55 65.04 190.74 65.59Q189.92 66.14 188.58 67.01Q187.23 67.87 185.12 69.02ZM187.38 60.19Q187.09 59.86 186.39 59.64Q185.7 59.42 184.74 59.42Q183.3 59.42 181.95 59.9Q180.61 60.38 179.43 61.18Q178.26 61.97 177.3 63.05Q176.34 64.13 175.62 65.33Q178.64 64.9 180.82 64.34Q183.01 63.79 184.45 63.19Q185.89 62.59 186.63 62.02Q187.38 61.44 187.57 60.96Q187.71 60.53 187.38 60.19ZM189.89 71.81Q189.84 72.0 189.7 72.34Q189.55 72.67 189.38 73.03Q189.22 73.39 189.05 73.66Q188.88 73.92 188.74 73.92H188.59Q188.06 73.82 188.06 73.3Q188.06 73.06 188.71 70.99Q189.36 68.93 190.54 65.78Q191.71 62.64 193.34 58.73Q194.98 54.82 196.85 50.88Q206.93 29.9 215.81 27.65Q216.05 27.55 216.5 27.46Q216.96 27.36 217.49 27.36Q218.06 27.36 218.57 27.55Q219.07 27.74 219.36 28.27Q219.5 28.46 219.6 28.85Q219.7 29.23 219.53 29.95Q219.36 30.67 218.74 31.9Q218.11 33.12 216.79 34.99Q215.47 36.86 213.31 39.5Q211.15 42.14 207.84 45.74Q205.44 48.34 203.02 50.86Q200.59 53.38 198.65 55.32Q196.7 57.26 195.48 58.49Q194.26 59.71 194.21 59.71Q193.82 60.67 193.54 61.44Q193.25 62.21 192.91 63.02Q194.26 61.25 195.58 60.22Q196.9 59.18 198.1 58.68Q199.3 58.18 200.28 58.08Q201.26 57.98 201.94 58.03Q203.76 58.18 205.1 59.11Q206.45 60.05 206.69 61.3Q206.88 62.4 206.35 63.65Q205.82 64.9 204.86 66.05Q205.54 65.9 206.47 65.64Q207.41 65.38 208.39 65.04Q209.38 64.7 210.26 64.32Q211.15 63.94 211.73 63.5Q212.26 63.07 212.59 63.6Q212.78 63.84 212.74 64.08Q212.69 64.32 212.5 64.46Q210.82 65.71 208.49 66.46Q206.16 67.2 203.09 67.82Q202.08 68.64 200.66 69.43Q199.25 70.22 197.69 70.85Q196.13 71.47 194.59 71.86Q193.06 72.24 191.76 72.24Q190.61 72.24 189.89 71.81ZM218.3 28.9Q218.16 28.66 217.54 28.66Q215.23 28.66 212.93 30.24Q210.62 31.82 208.44 34.37Q206.26 36.91 204.24 40.06Q202.22 43.2 200.54 46.32Q198.86 49.44 197.57 52.2Q196.27 54.96 195.5 56.74Q198.62 53.66 201.6 50.57Q204.58 47.47 207.22 44.57Q209.86 41.66 212.04 39.07Q214.22 36.48 215.71 34.39Q217.2 32.3 217.9 30.89Q218.59 29.47 218.3 28.9ZM201.84 59.28Q201.74 59.28 201.6 59.26Q201.46 59.23 201.36 59.23Q200.54 59.23 199.37 59.54Q198.19 59.86 196.85 60.79Q195.5 61.73 194.09 63.5Q192.67 65.28 191.33 68.26Q192.24 67.97 193.44 67.8Q194.64 67.63 196.08 67.49Q197.62 67.3 199.32 67.1Q201.02 66.91 202.7 66.53Q203.86 65.57 204.79 64.27Q205.73 62.98 205.44 61.49Q205.34 60.86 204.38 60.12Q203.42 59.38 201.84 59.28ZM190.56 69.98 190.42 70.42Q190.42 70.61 190.56 70.7Q190.94 70.94 191.76 70.94Q192.48 70.94 193.44 70.78Q194.4 70.61 195.5 70.27Q196.61 69.94 197.81 69.43Q199.01 68.93 200.16 68.26Q199.1 68.4 198.12 68.52Q197.14 68.64 196.22 68.74Q194.3 68.98 192.7 69.22Q191.09 69.46 190.56 69.98ZM226.24 63.74Q226.38 63.98 226.26 64.25Q226.14 64.51 225.9 64.61Q225.57 64.8 224.99 65.16Q224.42 65.52 223.77 65.81Q223.12 66.1 222.54 66.22Q221.97 66.34 221.63 66.14Q221.06 65.76 220.89 64.54Q220.72 63.31 220.65 61.99Q220.58 60.67 220.41 59.64Q220.24 58.61 219.71 58.61Q218.8 58.61 217.62 59.88Q216.45 61.15 215.15 63.1Q213.86 65.04 212.51 67.34Q211.17 69.65 209.87 71.66Q209.68 72.0 209.3 72.0Q209.2 72.0 209.01 71.9Q208.53 71.66 208.77 71.09Q208.77 71.04 209.1 70.25Q209.44 69.46 209.9 68.18Q210.35 66.91 210.9 65.35Q211.46 63.79 211.94 62.26Q212.42 60.72 212.73 59.4Q213.04 58.08 213.04 57.31Q213.04 56.69 213.66 56.69Q214.29 56.69 214.29 57.31Q214.29 57.84 214.12 58.87Q213.95 59.9 213.66 61.08Q213.38 62.26 213.02 63.46Q212.66 64.66 212.32 65.57Q213.09 64.13 214.07 62.66Q215.06 61.2 216.09 60.02Q217.12 58.85 218.1 58.08Q219.09 57.31 219.9 57.31Q220.91 57.26 221.3 58.08Q221.68 58.9 221.78 60.1Q221.87 61.3 221.9 62.57Q221.92 63.84 222.26 64.75Q222.35 64.9 222.76 64.75Q223.17 64.61 223.7 64.37Q224.22 64.13 224.7 63.86Q225.18 63.6 225.38 63.5Q225.62 63.41 225.88 63.46Q226.14 63.5 226.24 63.74ZM228.18 72.0Q226.93 72.0 225.97 71.18Q225.25 70.56 224.94 69.55Q224.62 68.54 224.77 67.25Q224.91 65.95 225.61 64.42Q226.3 62.88 227.65 61.25Q229.76 58.75 231.54 57.74Q233.31 56.74 234.66 56.74Q235.62 56.74 236.34 57.17Q237.44 57.84 237.75 59.11Q238.06 60.38 237.49 61.87Q237.39 62.11 237.15 62.23Q236.91 62.35 236.67 62.26Q236.1 62.02 236.34 61.44Q236.72 60.38 236.55 59.52Q236.38 58.66 235.71 58.27Q235.28 57.98 234.61 57.98Q233.55 57.98 232.02 58.87Q230.48 59.76 228.61 62.06Q226.35 64.85 226.06 67.08Q225.78 69.31 226.83 70.27Q227.41 70.75 228.18 70.75Q229.33 70.75 230.55 69.91Q231.78 69.07 232.93 67.9Q234.08 66.72 235.02 65.45Q235.95 64.18 236.53 63.26L237.01 62.59Q237.25 62.21 237.51 62.14Q237.78 62.06 237.92 62.16Q238.4 62.35 238.4 62.93Q238.4 63.5 238.26 65.04Q237.82 69.94 238.21 70.32Q238.3 70.46 238.81 70.27Q239.31 70.08 240.03 69.6Q240.75 69.12 241.59 68.45Q242.43 67.78 243.15 67.01Q244.74 65.33 245.34 64.46Q245.94 63.6 245.98 63.6Q246.32 63.07 246.85 63.5Q247.38 63.84 246.94 64.37Q246.94 64.42 246.34 65.28Q245.74 66.14 244.11 67.82Q243.34 68.69 242.43 69.43Q241.52 70.18 240.66 70.7Q239.79 71.23 239.02 71.47Q238.26 71.71 237.73 71.52Q236.77 71.18 236.74 69.34Q236.72 67.49 236.96 64.9Q236.29 65.9 235.3 67.13Q234.32 68.35 233.17 69.43Q232.02 70.51 230.74 71.26Q229.47 72.0 228.18 72.0ZM262.7 47.38Q262.94 47.47 263.06 47.71Q263.18 47.95 263.09 48.19Q262.94 48.62 262.13 49.08Q261.31 49.54 260.02 49.97Q258.72 50.4 257.04 50.83Q255.36 51.26 253.54 51.7Q251.42 55.82 249.41 60.07Q247.39 64.32 245.62 68.3Q243.84 72.29 242.35 75.77Q240.86 79.25 239.78 81.84Q238.7 84.43 238.08 85.99Q237.46 87.55 237.46 87.6Q237.26 88.03 236.88 88.03Q236.78 88.03 236.74 88.01Q236.69 87.98 236.64 87.98Q236.4 87.89 236.3 87.65Q236.21 87.41 236.3 87.17Q236.4 86.88 237.05 85.25Q237.7 83.62 238.75 81.05Q239.81 78.48 241.25 75.14Q242.69 71.81 244.37 68.02Q246.05 64.22 247.97 60.14Q249.89 56.06 251.9 52.08Q249.74 52.51 247.68 52.9Q245.62 53.28 243.84 53.62Q243.6 53.62 243.38 53.5Q243.17 53.38 243.12 53.09Q243.02 52.46 243.65 52.37Q245.95 51.98 248.23 51.53Q250.51 51.07 252.67 50.59Q252.77 50.35 252.91 50.11Q253.06 49.87 253.2 49.63Q253.2 49.54 253.25 49.54Q255.12 45.98 256.99 42.67Q258.86 39.36 260.71 36.55Q262.56 33.74 264.34 31.58Q266.11 29.42 267.74 28.13Q269.42 26.78 270.53 26.04Q271.63 25.3 272.35 24.96Q273.07 24.62 273.48 24.6Q273.89 24.58 274.18 24.72Q274.75 25.01 274.75 25.73Q274.8 26.64 273.72 28.54Q272.64 30.43 270.89 32.86Q269.14 35.28 266.9 37.94Q264.67 40.61 262.42 43.03Q260.16 45.46 258.05 47.38Q255.94 49.3 254.4 50.21Q257.47 49.49 259.56 48.84Q261.65 48.19 261.94 47.76Q262.08 47.18 262.7 47.38ZM268.51 29.09Q267.07 30.24 265.51 32.14Q263.95 34.03 262.3 36.48Q260.64 38.93 258.91 41.86Q257.18 44.78 255.5 47.95Q257.23 46.61 259.22 44.62Q261.22 42.62 263.23 40.37Q265.25 38.11 267.1 35.81Q268.94 33.5 270.36 31.49Q271.78 29.47 272.66 27.98Q273.55 26.5 273.55 25.87Q273.41 25.87 273.07 26.02Q272.74 26.16 272.16 26.5Q271.58 26.83 270.7 27.46Q269.81 28.08 268.51 29.09ZM260.75 55.63Q260.51 55.54 260.44 55.3Q260.37 55.06 260.46 54.82L261.09 53.57Q261.18 53.33 261.42 53.26Q261.66 53.18 261.9 53.28Q262.14 53.38 262.22 53.62Q262.29 53.86 262.19 54.1L261.57 55.34Q261.42 55.68 261.04 55.68Q260.85 55.68 260.75 55.63ZM264.54 63.5Q264.78 63.6 264.78 63.82Q264.78 64.03 264.64 64.27Q264.59 64.32 264.16 64.75Q263.73 65.18 262.65 66.05Q261.57 66.91 259.74 68.21Q257.92 69.5 255.09 71.23Q254.66 71.52 254.15 71.76Q253.65 72.0 253.22 72.0Q252.74 72.0 252.45 71.66Q251.92 71.14 252.38 69.62Q252.83 68.11 253.86 66.07Q254.9 64.03 256.36 61.7Q257.82 59.38 259.26 57.22Q259.6 56.74 260.13 57.07Q260.61 57.41 260.27 57.94Q258.98 59.86 257.73 61.92Q256.48 63.98 255.5 65.76Q254.51 67.54 253.91 68.86Q253.31 70.18 253.36 70.7Q253.65 70.7 254.42 70.18Q259.5 66.86 261.62 65.3Q263.73 63.74 263.73 63.7Q263.92 63.55 264.04 63.43Q264.16 63.31 264.54 63.5ZM285.34 62.16Q285.54 62.35 285.49 62.59Q285.44 62.83 285.25 63.02Q283.71 64.56 282.42 65.76Q281.12 66.96 279.99 67.87Q278.86 68.78 277.83 69.46Q276.8 70.13 275.79 70.66Q275.36 70.9 275.1 70.8Q274.83 70.7 274.69 70.61Q274.16 70.22 274.3 69.12Q274.45 68.02 274.98 65.81Q275.17 64.99 275.41 63.96Q275.65 62.93 275.79 61.97Q275.94 61.01 275.91 60.26Q275.89 59.52 275.6 59.28Q275.36 59.04 274.5 59.42Q273.44 59.9 272.41 60.86Q271.38 61.82 270.37 63.05Q269.36 64.27 268.45 65.59Q267.54 66.91 266.72 68.06Q265.47 69.89 264.78 70.8Q264.08 71.71 263.5 71.95Q263.41 71.95 263.34 71.98Q263.26 72.0 263.17 72.0Q262.93 72.0 262.64 71.81Q262.4 71.57 262.35 71.11Q262.3 70.66 262.47 69.77Q262.64 68.88 263.05 67.44Q263.46 66.0 264.08 63.84Q264.75 61.68 265.33 59.64Q265.9 57.6 266.14 56.26Q266.24 55.63 266.82 55.73Q267.49 55.82 267.39 56.45Q267.15 57.84 266.55 59.93Q265.95 62.02 265.28 64.22Q264.8 65.76 264.32 67.46Q263.84 69.17 263.65 70.22Q264.03 69.7 264.58 68.9Q265.14 68.11 265.66 67.34Q266.48 66.1 267.46 64.73Q268.45 63.36 269.5 62.11Q270.56 60.86 271.71 59.83Q272.86 58.8 274.02 58.27Q274.69 57.94 275.31 57.94Q275.94 57.94 276.42 58.32Q277.38 59.14 277.14 61.15Q276.9 63.17 276.22 66.1Q275.98 66.91 275.79 67.87Q275.6 68.83 275.55 69.36Q276.37 68.93 277.23 68.38Q278.1 67.82 279.15 66.98Q280.21 66.14 281.5 64.97Q282.8 63.79 284.43 62.16Q284.62 61.97 284.89 61.97Q285.15 61.97 285.34 62.16ZM278.02 94.32Q276.91 94.32 276.17 93.84Q275.42 93.36 274.85 92.45Q273.02 89.57 274.42 86.3Q275.23 84.38 277.1 82.51Q278.98 80.64 281.52 78.98Q284.06 77.33 287.09 75.94Q290.11 74.54 293.23 73.54Q294.05 72.05 294.77 70.7Q295.49 69.36 296.16 68.16Q296.4 67.78 296.59 67.37Q296.78 66.96 296.98 66.58Q296.06 67.49 294.98 68.3Q293.9 69.12 292.7 69.77Q291.5 70.42 290.23 70.8Q288.96 71.18 287.62 71.18Q286.22 71.18 285.05 70.68Q283.87 70.18 283.2 69.22Q282.72 68.5 282.58 67.51Q282.43 66.53 282.84 65.33Q283.25 64.13 284.23 62.74Q285.22 61.34 287.04 59.86Q289.06 58.18 290.76 57.5Q292.46 56.83 293.86 56.83Q294.96 56.83 295.82 57.19Q296.69 57.55 297.31 58.08Q298.32 58.99 298.68 60.26Q299.04 61.54 298.75 62.88Q299.09 62.5 299.35 62.16Q299.62 61.82 299.86 61.54Q300.43 60.62 300.74 60.12Q301.06 59.62 301.27 59.4Q301.49 59.18 301.61 59.18Q301.73 59.18 301.87 59.18Q302.3 59.28 302.4 59.71Q302.45 59.95 302.02 60.67Q301.58 61.39 300.82 62.4Q300.67 62.64 300.53 62.88Q300.38 63.12 300.19 63.36Q299.66 64.27 298.92 65.66Q298.18 67.06 297.26 68.74Q296.69 69.84 296.11 70.9Q295.54 71.95 294.96 73.01Q295.39 72.86 295.68 72.77Q295.97 72.67 296.21 72.58Q296.45 72.48 296.71 72.41Q296.98 72.34 297.41 72.24Q298.03 72.14 298.18 72.77Q298.27 73.34 297.7 73.49Q297.12 73.58 296.71 73.7Q296.3 73.82 295.92 73.94Q295.54 74.06 295.1 74.23Q294.67 74.4 294.1 74.59Q291.89 78.58 289.73 82.13Q287.57 85.68 285.5 88.37Q283.44 91.06 281.54 92.66Q279.65 94.27 278.02 94.32ZM296.45 59.04Q295.97 58.61 295.32 58.34Q294.67 58.08 293.81 58.08Q292.66 58.08 291.14 58.7Q289.63 59.33 287.86 60.82Q286.27 62.11 285.38 63.29Q284.5 64.46 284.11 65.45Q283.73 66.43 283.8 67.22Q283.87 68.02 284.26 68.54Q284.69 69.22 285.58 69.6Q286.46 69.98 287.62 69.98Q288.96 69.98 290.23 69.53Q291.5 69.07 292.7 68.33Q293.9 67.58 294.98 66.67Q296.06 65.76 296.98 64.9Q296.64 64.46 296.93 64.13Q297.74 62.83 297.62 61.39Q297.5 59.95 296.45 59.04ZM277.97 93.07Q279.41 93.02 281.16 91.39Q282.91 89.76 284.83 87.19Q286.75 84.62 288.7 81.46Q290.64 78.29 292.37 75.17Q289.54 76.18 286.82 77.47Q284.11 78.77 281.86 80.28Q279.6 81.79 277.94 83.45Q276.29 85.1 275.57 86.83Q274.42 89.42 275.9 91.78Q276.77 93.12 277.97 93.07Z" fill="url(#celebratingGrad)"/>
+    </g>
+
+    <!-- "pagehaul’s" (Satoshi Bold outlined with GPOS kern; stacked stroke-under-fill eliminates paint-order hazard) -->
+    <g id="headlinePagehauls">
+      <path d="M310.27 79.24V53.22H314.34L314.62 55.92Q315.42 54.4 317.05 53.54Q318.69 52.68 320.74 52.68Q324.49 52.68 326.77 55.2Q329.06 57.72 329.06 61.89Q329.06 66.14 326.85 68.8Q324.63 71.47 320.74 71.47Q318.73 71.47 317.11 70.71Q315.49 69.96 314.66 68.62V79.24ZM319.7 67.51Q322 67.51 323.32 66.01Q324.63 64.52 324.63 62.11Q324.63 59.7 323.3 58.18Q321.97 56.67 319.7 56.67Q317.43 56.67 316.06 58.18Q314.7 59.7 314.7 62.11Q314.7 64.52 316.06 66.01Q317.43 67.51 319.7 67.51ZM337.24 71.47Q334.44 71.47 332.8 69.96Q331.16 68.44 331.16 65.92Q331.16 63.48 332.87 62.0Q334.58 60.52 337.75 60.27L343.08 59.88V59.48Q343.08 56.1 339.4 56.1Q337.46 56.1 336.42 56.87Q335.37 57.64 335.37 59.05H331.63Q331.63 56.17 333.81 54.42Q335.98 52.68 339.62 52.68Q343.26 52.68 345.31 54.62Q347.36 56.56 347.36 60.2V71.0H343.51L343.18 68.37Q342.61 69.74 340.97 70.6Q339.33 71.47 337.24 71.47ZM338.68 68.16Q340.74 68.16 341.92 67Q343.11 65.85 343.11 63.8V62.86L339.4 63.15Q335.62 63.51 335.62 65.74Q335.62 68.16 338.68 68.16ZM350.07 61.71Q350.07 57.79 352.41 55.21Q354.75 52.64 358.53 52.64Q362.67 52.64 364.33 55.66L364.58 53.22H368.65V70.1Q368.65 74.56 366.15 77.16Q363.64 79.75 359.32 79.75Q355.47 79.75 353.02 77.7Q350.58 75.64 350.18 72.08H354.57Q354.79 73.81 356.05 74.78Q357.31 75.75 359.32 75.75Q361.59 75.75 362.94 74.44Q364.29 73.12 364.29 70.89V67.94Q363.46 69.2 361.9 69.92Q360.33 70.64 358.42 70.64Q354.68 70.64 352.38 68.12Q350.07 65.6 350.07 61.71ZM354.5 61.6Q354.5 63.87 355.83 65.35Q357.16 66.82 359.29 66.82Q361.52 66.82 362.85 65.38Q364.18 63.94 364.18 61.6Q364.18 59.3 362.87 57.9Q361.56 56.49 359.29 56.49Q357.13 56.49 355.81 57.93Q354.5 59.37 354.5 61.6ZM380.54 71.47Q376.58 71.47 374.06 68.86Q371.54 66.25 371.54 62.11Q371.54 57.93 374.01 55.3Q376.47 52.68 380.4 52.68Q384.39 52.68 386.75 55.14Q389.11 57.61 389.11 61.78V63.12L375.72 63.15Q376.22 67.87 380.61 67.87Q384.32 67.87 385.11 65.24H389.18Q388.6 68.16 386.32 69.81Q384.03 71.47 380.54 71.47ZM380.43 56.28Q376.47 56.28 375.82 60.34H384.75Q384.75 58.51 383.58 57.39Q382.41 56.28 380.43 56.28ZM396.43 71.0H392.04V44.22H396.46V55.52Q397.33 54.19 398.84 53.43Q400.35 52.68 402.22 52.68Q405.46 52.68 407.19 54.62Q408.92 56.56 408.92 60.06V71.0H404.53V61.1Q404.53 58.9 403.54 57.79Q402.55 56.67 400.82 56.67Q398.77 56.67 397.6 57.95Q396.43 59.23 396.43 61.28ZM417.93 71.47Q415.12 71.47 413.49 69.96Q411.85 68.44 411.85 65.92Q411.85 63.48 413.56 62.0Q415.27 60.52 418.44 60.27L423.76 59.88V59.48Q423.76 56.1 420.09 56.1Q418.15 56.1 417.1 56.87Q416.06 57.64 416.06 59.05H412.32Q412.32 56.17 414.49 54.42Q416.67 52.68 420.31 52.68Q423.94 52.68 426 54.62Q428.05 56.56 428.05 60.2V71.0H424.2L423.87 68.37Q423.3 69.74 421.66 70.6Q420.02 71.47 417.93 71.47ZM419.37 68.16Q421.42 68.16 422.61 67Q423.8 65.85 423.8 63.8V62.86L420.09 63.15Q416.31 63.51 416.31 65.74Q416.31 68.16 419.37 68.16ZM443.83 53.22H448.22V71.0H444.15L443.83 68.62Q443.0 69.88 441.42 70.68Q439.83 71.47 438.07 71.47Q435.01 71.47 433.28 69.54Q431.55 67.62 431.55 64.34V53.22H435.94V62.79Q435.94 67.54 439.72 67.54Q443.83 67.54 443.83 62.54ZM456.58 71.0H452.23V44.22H456.58ZM466.17 47.71Q466.17 49.98 464.8 51.56Q463.44 53.14 461.28 53.43V51.7Q462.46 51.49 463.2 50.8Q463.94 50.12 463.94 49.18Q463.47 49.36 462.93 49.36Q461.92 49.36 461.26 48.7Q460.59 48.03 460.59 46.88Q460.59 45.69 461.33 44.94Q462.07 44.18 463.26 44.18Q464.55 44.18 465.36 45.15Q466.17 46.12 466.17 47.71ZM466.8 65.6H470.97Q471.01 66.79 471.84 67.45Q472.66 68.12 474.18 68.12Q475.69 68.12 476.52 67.54Q477.34 66.97 477.34 66Q477.34 64.56 475.29 64.09L472.09 63.33Q469.64 62.79 468.49 61.59Q467.34 60.38 467.34 58.26Q467.34 55.66 469.3 54.17Q471.26 52.68 474.39 52.68Q477.38 52.68 479.23 54.26Q481.09 55.84 481.12 58.44H476.95Q476.91 57.28 476.19 56.62Q475.47 55.95 474.21 55.95Q472.92 55.95 472.2 56.51Q471.48 57.07 471.48 58.08Q471.48 59.55 473.78 60.09L476.98 60.85Q479.29 61.39 480.39 62.5Q481.48 63.62 481.48 65.64Q481.48 68.3 479.43 69.88Q477.38 71.47 474.03 71.47Q470.72 71.47 468.76 69.85Q466.8 68.23 466.8 65.6Z" fill="none" stroke="#2A2892" stroke-opacity="0.62" stroke-width="1.3" stroke-linejoin="round"/>
+      <path d="M310.27 79.24V53.22H314.34L314.62 55.92Q315.42 54.4 317.05 53.54Q318.69 52.68 320.74 52.68Q324.49 52.68 326.77 55.2Q329.06 57.72 329.06 61.89Q329.06 66.14 326.85 68.8Q324.63 71.47 320.74 71.47Q318.73 71.47 317.11 70.71Q315.49 69.96 314.66 68.62V79.24ZM319.7 67.51Q322 67.51 323.32 66.01Q324.63 64.52 324.63 62.11Q324.63 59.7 323.3 58.18Q321.97 56.67 319.7 56.67Q317.43 56.67 316.06 58.18Q314.7 59.7 314.7 62.11Q314.7 64.52 316.06 66.01Q317.43 67.51 319.7 67.51ZM337.24 71.47Q334.44 71.47 332.8 69.96Q331.16 68.44 331.16 65.92Q331.16 63.48 332.87 62.0Q334.58 60.52 337.75 60.27L343.08 59.88V59.48Q343.08 56.1 339.4 56.1Q337.46 56.1 336.42 56.87Q335.37 57.64 335.37 59.05H331.63Q331.63 56.17 333.81 54.42Q335.98 52.68 339.62 52.68Q343.26 52.68 345.31 54.62Q347.36 56.56 347.36 60.2V71.0H343.51L343.18 68.37Q342.61 69.74 340.97 70.6Q339.33 71.47 337.24 71.47ZM338.68 68.16Q340.74 68.16 341.92 67Q343.11 65.85 343.11 63.8V62.86L339.4 63.15Q335.62 63.51 335.62 65.74Q335.62 68.16 338.68 68.16ZM350.07 61.71Q350.07 57.79 352.41 55.21Q354.75 52.64 358.53 52.64Q362.67 52.64 364.33 55.66L364.58 53.22H368.65V70.1Q368.65 74.56 366.15 77.16Q363.64 79.75 359.32 79.75Q355.47 79.75 353.02 77.7Q350.58 75.64 350.18 72.08H354.57Q354.79 73.81 356.05 74.78Q357.31 75.75 359.32 75.75Q361.59 75.75 362.94 74.44Q364.29 73.12 364.29 70.89V67.94Q363.46 69.2 361.9 69.92Q360.33 70.64 358.42 70.64Q354.68 70.64 352.38 68.12Q350.07 65.6 350.07 61.71ZM354.5 61.6Q354.5 63.87 355.83 65.35Q357.16 66.82 359.29 66.82Q361.52 66.82 362.85 65.38Q364.18 63.94 364.18 61.6Q364.18 59.3 362.87 57.9Q361.56 56.49 359.29 56.49Q357.13 56.49 355.81 57.93Q354.5 59.37 354.5 61.6ZM380.54 71.47Q376.58 71.47 374.06 68.86Q371.54 66.25 371.54 62.11Q371.54 57.93 374.01 55.3Q376.47 52.68 380.4 52.68Q384.39 52.68 386.75 55.14Q389.11 57.61 389.11 61.78V63.12L375.72 63.15Q376.22 67.87 380.61 67.87Q384.32 67.87 385.11 65.24H389.18Q388.6 68.16 386.32 69.81Q384.03 71.47 380.54 71.47ZM380.43 56.28Q376.47 56.28 375.82 60.34H384.75Q384.75 58.51 383.58 57.39Q382.41 56.28 380.43 56.28ZM396.43 71.0H392.04V44.22H396.46V55.52Q397.33 54.19 398.84 53.43Q400.35 52.68 402.22 52.68Q405.46 52.68 407.19 54.62Q408.92 56.56 408.92 60.06V71.0H404.53V61.1Q404.53 58.9 403.54 57.79Q402.55 56.67 400.82 56.67Q398.77 56.67 397.6 57.95Q396.43 59.23 396.43 61.28ZM417.93 71.47Q415.12 71.47 413.49 69.96Q411.85 68.44 411.85 65.92Q411.85 63.48 413.56 62.0Q415.27 60.52 418.44 60.27L423.76 59.88V59.48Q423.76 56.1 420.09 56.1Q418.15 56.1 417.1 56.87Q416.06 57.64 416.06 59.05H412.32Q412.32 56.17 414.49 54.42Q416.67 52.68 420.31 52.68Q423.94 52.68 426 54.62Q428.05 56.56 428.05 60.2V71.0H424.2L423.87 68.37Q423.3 69.74 421.66 70.6Q420.02 71.47 417.93 71.47ZM419.37 68.16Q421.42 68.16 422.61 67Q423.8 65.85 423.8 63.8V62.86L420.09 63.15Q416.31 63.51 416.31 65.74Q416.31 68.16 419.37 68.16ZM443.83 53.22H448.22V71.0H444.15L443.83 68.62Q443.0 69.88 441.42 70.68Q439.83 71.47 438.07 71.47Q435.01 71.47 433.28 69.54Q431.55 67.62 431.55 64.34V53.22H435.94V62.79Q435.94 67.54 439.72 67.54Q443.83 67.54 443.83 62.54ZM456.58 71.0H452.23V44.22H456.58ZM466.17 47.71Q466.17 49.98 464.8 51.56Q463.44 53.14 461.28 53.43V51.7Q462.46 51.49 463.2 50.8Q463.94 50.12 463.94 49.18Q463.47 49.36 462.93 49.36Q461.92 49.36 461.26 48.7Q460.59 48.03 460.59 46.88Q460.59 45.69 461.33 44.94Q462.07 44.18 463.26 44.18Q464.55 44.18 465.36 45.15Q466.17 46.12 466.17 47.71ZM466.8 65.6H470.97Q471.01 66.79 471.84 67.45Q472.66 68.12 474.18 68.12Q475.69 68.12 476.52 67.54Q477.34 66.97 477.34 66Q477.34 64.56 475.29 64.09L472.09 63.33Q469.64 62.79 468.49 61.59Q467.34 60.38 467.34 58.26Q467.34 55.66 469.3 54.17Q471.26 52.68 474.39 52.68Q477.38 52.68 479.23 54.26Q481.09 55.84 481.12 58.44H476.95Q476.91 57.28 476.19 56.62Q475.47 55.95 474.21 55.95Q472.92 55.95 472.2 56.51Q471.48 57.07 471.48 58.08Q471.48 59.55 473.78 60.09L476.98 60.85Q479.29 61.39 480.39 62.5Q481.48 63.62 481.48 65.64Q481.48 68.3 479.43 69.88Q477.38 71.47 474.03 71.47Q470.72 71.47 468.76 69.85Q466.8 68.23 466.8 65.6Z" fill="url(#pagehaulLightGrad)"/>
+    </g>
+
+    <!-- Drop shadow under hero Christmas slip -->
+    <g filter="url(#deckDropDeep)" opacity="0.62" transform="translate(4, 10)">
+      <g transform="translate(338, 180) rotate(-1.4) scale(0.82) translate(-296, -61)">
+        <path d="M0,0 L570,0 L592,22 L592,122 L0,122 Z" fill="#06051E"/>
+      </g>
+    </g>
+
+    <!-- Hero warm-ivory folded Christmas slip -->
+    <g id="bannerDeckSlipHero" transform="translate(338, 180) rotate(-1.4) scale(0.82) translate(-296, -61)">
+      <path d="M0,0 L570,0 L592,22 L592,122 L0,122 Z" fill="url(#deckPaperHero)"/>
+      <g clip-path="url(#clipDeckHero)">
+        <line x1="0" y1="0.8" x2="570" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.96" stroke-width="1.5"/>
+        <!-- Pre-outlined Cabinet Grotesk Black "Christmas" -->
+        <g id="origamiChristmasGlyphs" fill="url(#deckInk)">
+          <path d="M370 -8C513 -8 617 61 673 165L523 294C505 229 453 166 368 166C275 166 220 235 220 336C220 437 275 506 368 506C453 506 505 443 523 378L673 507C617 611 513 680 370 680C156 680 25 529 25 336C25 143 156 -8 370 -8Z" transform="translate(65.10, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M220 0V269C220 349 233 368 285 368C339 368 350 336 350 276V0H530V346C530 447 474 504 382 504C279 504 234 429 220 347V670H40V0Z" transform="translate(129.33, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M220 0V249C220 329 258 368 299 368C328 368 340 349 340 321C340 291 320 253 302 232H467C481 257 501 308 501 368C501 450 469 504 383 504C282 504 235 412 220 327V494H40V0Z" transform="translate(183.18, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M220 0V494H40V0Z" transform="translate(230.80, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M278 -10C405 -10 483 52 483 145C483 225 429 265 322 296L271 311C207 330 193 337 193 352C193 364 205 372 230 372C279 372 349 352 413 305L474 433C435 462 356 503 247 503C116 503 31 444 31 342C31 259 87 222 188 195L256 177C306 164 323 157 323 142C323 128 310 122 283 122C224 122 139 156 82 195L15 65C64 27 164 -10 278 -10Z" transform="translate(254.61, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M255 -10C335 -10 388 28 409 52L360 187C344 162 318 146 296 146C273 146 260 159 260 185V358H380V494H260V630L80 550V494H10V358H80V159C80 63 127 -10 255 -10Z" transform="translate(301.46, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M220 0V269C220 349 233 368 280 368C329 368 340 336 340 276V0H520V269C520 349 533 368 580 368C629 368 640 336 640 276V0H820V346C820 447 768 504 682 504C573 504 533 430 520 348C520 447 468 504 382 504C273 504 233 430 220 348V494H40V0Z" transform="translate(340.91, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M149 -11C250 -11 288 68 303 132V94C303 24 358 0 414 0H516V137H487C469 137 463 144 463 166V315C463 442 385 504 258 504C155 504 68 464 6 408L86 276C127 322 191 353 248 353C288 353 303 341 308 313L175 272C65 238 20 194 20 114C20 25 77 -11 149 -11ZM180 139C180 152 188 162 222 174L303 203V188C303 137 277 114 218 114C192 114 180 123 180 139Z" transform="translate(422.03, 92.00) scale(0.096000, -0.096000)"/>
+          <path d="M278 -10C405 -10 483 52 483 145C483 225 429 265 322 296L271 311C207 330 193 337 193 352C193 364 205 372 230 372C279 372 349 352 413 305L474 433C435 462 356 503 247 503C116 503 31 444 31 342C31 259 87 222 188 195L256 177C306 164 323 157 323 142C323 128 310 122 283 122C224 122 139 156 82 195L15 65C64 27 164 -10 278 -10Z" transform="translate(471.09, 92.00) scale(0.096000, -0.096000)"/>
+        </g>
+        <!-- Faceted 4-point cobalt North Star dot on 'i' (nudged up -3.6px for crisp gap above stem) -->
+        <g id="origamiIStar" transform="translate(0, -3.6)">
+          <path d="M243.3,34.0 L243.3,21.4 Q245.8,31.5 255.9,34.0 Z" fill="#5A5CF2"/>
+          <path d="M243.3,34.0 L230.7,34.0 Q240.8,31.5 243.3,21.4 Z" fill="#3B3CCE"/>
+          <path d="M243.3,34.0 L255.9,34.0 Q245.8,36.5 243.3,46.6 Z" fill="#2A2AA8"/>
+          <path d="M243.3,34.0 L243.3,46.6 Q240.8,36.5 230.7,34.0 Z" fill="#1E1E84"/>
+        </g>
+        <!-- Soft blurred dog-ear contact AO shadow matching paper tree tiers -->
+        <path d="M570,0 L564,25 L592,22 Z" fill="#0B0B32" fill-opacity="0.24" filter="url(#dogEarAO)"/>
+      </g>
+      <path d="M570,0 L570,22 L592,22 Z" fill="url(#deckFoldLight)"/>
+      <path d="M570,0 L592,22" fill="none" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="1.2"/>
+    </g>
+
+    <!-- Shadow of tilted satin champagne-gold FIRST slip -->
+    <g filter="url(#deckDropMid)" opacity="0.58" transform="translate(3, 8)">
+      <g transform="translate(352, 118) rotate(4.2) scale(0.69) translate(-79, -24)">
+        <path d="M0,0 L144,0 L158,14 L158,48 L0,48 Z" fill="#080726"/>
+      </g>
+    </g>
+
+    <!-- Tilted satin champagne-gold FIRST badge -->
+    <g id="bannerDeckSlipFirst" transform="translate(352, 118) rotate(4.2) scale(0.69) translate(-79, -24)">
+      <path d="M0,0 L144,0 L158,14 L158,48 L0,48 Z" fill="url(#deckCobalt)"/>
+      <g clip-path="url(#clipDeckFirst)">
+        <line x1="0" y1="0.8" x2="144" y2="0.8" stroke="#FFFFFF" stroke-opacity="0.58" stroke-width="1.2"/>
+        <path d="M144,0 L139,17 L158,14 Z" fill="#0B0B32" fill-opacity="0.24" filter="url(#dogEarAO)"/>
+        <path d="M49.06 25.27H42.94V32.0H40.06V15.55H50.23V18.21H42.94V22.69H49.06ZM60.9 15.55V32.0H58.02V15.55ZM72.62 32.0H69.74V15.55H76.02Q78.83 15.55 80.38 16.9Q81.94 18.25 81.94 20.68Q81.94 24.04 78.97 25.25L82.09 32.0H78.94L76.15 25.86H72.62ZM72.62 18.12V23.31H76.02Q77.39 23.31 78.16 22.62Q78.92 21.92 78.92 20.68Q78.92 19.47 78.16 18.79Q77.39 18.12 76.02 18.12ZM89.07 20.14Q89.07 17.98 90.7 16.62Q92.33 15.26 94.92 15.26Q97.42 15.26 98.9 16.55Q100.39 17.85 100.46 20.08H97.58Q97.53 19.02 96.81 18.42Q96.09 17.83 94.88 17.83Q93.55 17.83 92.75 18.42Q91.95 19.02 91.95 20.05Q91.95 21.74 93.95 22.19L96.54 22.75Q100.73 23.65 100.73 27.25Q100.73 29.55 99.08 30.92Q97.44 32.29 94.72 32.29Q92.09 32.29 90.49 30.99Q88.89 29.68 88.85 27.48H91.73Q91.75 28.51 92.54 29.11Q93.32 29.7 94.72 29.7Q96.16 29.7 97 29.12Q97.85 28.54 97.85 27.5Q97.85 25.86 95.93 25.45L93.32 24.87Q89.07 23.95 89.07 20.14ZM106.87 18.21V15.55H119.38V18.21H114.57V32.0H111.69V18.21Z" fill="#16145C"/>
+      </g>
+      <path d="M144,0 L144,14 L158,14 Z" fill="url(#deckFoldCobalt)"/>
+      <path d="M144,0 L158,14" fill="none" stroke="#FFFFFF" stroke-opacity="0.76" stroke-width="1.0"/>
+    </g>
+
+    <!-- Balancing micro-sparkles framing the slip (nudged clear for cleaner symmetry) -->
+    <path d="M610.0,152.0 Q611.1,156.8 615.9,157.9 Q611.1,159.0 610.0,163.8 Q608.9,159.0 604.1,157.9 Q608.9,156.8 610.0,152.0 Z" fill="#FFFFFF" fill-opacity="0.82"/>
+    <path d="M72.0,151.6 Q72.8,155.2 76.4,156.0 Q72.8,156.8 72.0,160.4 Q71.2,156.8 67.6,156.0 Q71.2,155.2 72.0,151.6 Z" fill="#D4D8FF" fill-opacity="0.72"/>
+  </g>
+</svg>
