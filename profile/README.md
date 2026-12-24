@@ -1,6 +1,10 @@
 <p align="center">
-  <a href="https://github.com/pagehaul-dev/pagehaul">
-    <img src="https://raw.githubusercontent.com/pagehaul-dev/pagehaul/main/assets/og-card.png" alt="pagehaul — self-hosted web scraper CLI and MCP server for AI agents" width="760">
+  <a href="[https://github.com/pagehaul-dev/pagehaul](https://github.com/pagehaul-dev/pagehaul)">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/pagehaul-dev/pagehaul/main/assets/COVER-DARK.png](https://raw.githubusercontent.com/pagehaul-dev/pagehaul/main/assets/COVER-DARK.png)">
+      <source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/pagehaul-dev/pagehaul/main/assets/COVER-LIGHT.png](https://raw.githubusercontent.com/pagehaul-dev/pagehaul/main/assets/COVER-LIGHT.png)">
+      <img src="[https://raw.githubusercontent.com/pagehaul-dev/pagehaul/main/assets/COVER-LIGHT.png](https://raw.githubusercontent.com/pagehaul-dev/pagehaul/main/assets/COVER-LIGHT.png)" alt="pagehaul — self-hosted web scraper CLI and MCP server for AI agents" width="760">
+    </picture>
   </a>
 </p>
 
@@ -11,16 +15,28 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/pagehaul-dev/pagehaul"><strong>GitHub</strong></a> ·
-  <a href="https://www.npmjs.com/package/pagehaul"><strong>npm</strong></a> ·
-  <a href="https://github.com/pagehaul-dev/pagehaul/blob/main/docs/MCP.md"><strong>MCP Server</strong></a> ·
-  <a href="https://github.com/pagehaul-dev/pagehaul/blob/main/SECURITY.md"><strong>Security</strong></a> ·
-  <a href="https://github.com/sponsors/pandabuild"><strong>Sponsor</strong></a>
+  <a href="[https://github.com/pagehaul-dev/pagehaul](https://github.com/pagehaul-dev/pagehaul)"><strong>GitHub</strong></a> ·
+  <a href="[https://www.npmjs.com/package/pagehaul](https://www.npmjs.com/package/pagehaul)"><strong>npm</strong></a> ·
+  <a href="[https://github.com/pagehaul-dev/pagehaul/blob/main/docs/MCP.md](https://github.com/pagehaul-dev/pagehaul/blob/main/docs/MCP.md)"><strong>MCP Server</strong></a> ·
+  <a href="[https://github.com/pagehaul-dev/pagehaul/blob/main/SECURITY.md](https://github.com/pagehaul-dev/pagehaul/blob/main/SECURITY.md)"><strong>Security</strong></a> ·
+  <a href="[https://github.com/sponsors/pandabuild](https://github.com/sponsors/pandabuild)"><strong>Sponsor</strong></a>
 </p>
 
 ```bash
 npx -y pagehaul scrape https://example.com
 ```
+
+<br />
+
+<p align="center">
+  <img src="./assets/christmas-banner.svg" alt="PageHaul Christmas banner." width="760">
+</p>
+
+<p align="center">
+  Merry Christmas from PageHaul. If you give the tool a try over the break, feel free to say hello in Discussions.
+</p>
+
+<br />
 
 ### What lives here
 
