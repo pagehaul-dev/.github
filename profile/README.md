@@ -31,6 +31,9 @@
 ```sh
 npx -y pagehaul scrape https://example.com
 ```
+```sh
+npx -y pagehaul crawl https://example.com --crawl-depth=2 --crawl-max-pages=10
+```
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/pagehaul-dev/.github/main/profile/assets/christmas-banner.svg" alt="" width="760" />
