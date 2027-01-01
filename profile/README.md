@@ -33,11 +33,11 @@ npx -y pagehaul scrape https://example.com
 ```
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/pagehaul-dev/.github/main/profile/assets/christmas-banner.svg" alt="" width="760" />
+  <img src="https://raw.githubusercontent.com/pagehaul-dev/.github/main/profile/assets/pagehaul-newyear-2027-banner.svg" alt="Happy New Year 2027 from PageHaul" width="760" />
 </p>
 
 <p align="center">
-  Merry Christmas from PageHaul. If you give the tool a try over the break, feel free to say hello in <a href="https://github.com/pagehaul-dev/pagehaul/discussions">Discussions</a>.
+  Happy New Year 2027 from PageHaul. If you find it useful, consider giving the repo a <a href="https://github.com/pagehaul-dev/pagehaul">star on GitHub</a>.
 </p>
 
 ## What lives here
